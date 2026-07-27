@@ -1,0 +1,9 @@
+{
+  "source": "source-editing-enhanced",
+  "generator": "synthetic-html",
+  "created": "2026-06-13",
+  "license": "MIT",
+  "category": "invalid-script-tag",
+  "invalid": true,
+  "notes": "Enhanced source editing rejects script tags on apply."
+}

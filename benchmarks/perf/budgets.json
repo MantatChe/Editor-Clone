@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "description": "P22-S04 repeatable performance gate budgets. Durations are median wall-clock milliseconds for the scenario iterations on the CI runner; protected branches fail closed when any budget is exceeded.",
+  "scenarios": {
+    "typing-latency": {
+      "budgetMs": 900,
+      "iterations": 120,
+      "threshold": "median sample <= budgetMs"
+    },
+    "selection-mapping": {
+      "budgetMs": 1000,
+      "iterations": 400,
+      "threshold": "median sample <= budgetMs"
+    },
+    "downcast-large-document": {
+      "budgetMs": 1200,
+      "iterations": 1,
+      "threshold": "median sample <= budgetMs"
+    },
+    "large-html-paste": {
+      "budgetMs": 1600,
+      "iterations": 1,
+      "threshold": "median sample <= budgetMs"
+    },
+    "table-merge-split": {
+      "budgetMs": 1500,
+      "iterations": 18,
+      "threshold": "median sample <= budgetMs"
+    },
+    "marker-density": {
+      "budgetMs": 3500,
+      "iterations": 120,
+      "threshold": "median sample <= budgetMs"
+    },
+    "collaboration-transform-throughput": {
+      "budgetMs": 900,
+      "iterations": 5000,
+      "threshold": "median sample <= budgetMs"
+    }
+  }
+}

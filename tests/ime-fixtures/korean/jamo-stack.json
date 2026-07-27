@@ -1,0 +1,25 @@
+{
+  "name": "korean-jamo-stack",
+  "description": "korean-jamo-stack",
+  "initialModel": [],
+  "events": [
+    {
+      "type": "compositionstart"
+    },
+    {
+      "type": "compositionupdate",
+      "data": "ㅎ"
+    },
+    {
+      "type": "compositionupdate",
+      "data": "하"
+    },
+    {
+      "type": "compositionend",
+      "data": "하"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "하"
+  }
+}

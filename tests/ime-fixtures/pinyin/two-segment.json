@@ -1,0 +1,25 @@
+{
+  "name": "pinyin-two-segment",
+  "description": "pinyin-two-segment",
+  "initialModel": [],
+  "events": [
+    {
+      "type": "compositionstart"
+    },
+    {
+      "type": "compositionupdate",
+      "data": "ni"
+    },
+    {
+      "type": "compositionupdate",
+      "data": "nihao"
+    },
+    {
+      "type": "compositionend",
+      "data": "你好"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "你好"
+  }
+}

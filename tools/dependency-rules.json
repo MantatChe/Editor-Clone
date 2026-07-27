@@ -1,0 +1,755 @@
+{
+  "$comment": "SPDX-License-Identifier: MIT. Allowed cross-package imports. Read by tools/eslint-rules/no-internal-imports.cjs. Aligned with architecture Ch. 2.3.",
+  "allow": {
+    "@editor-clone-app/editor-builder": [
+      "@editor-clone/builder-analysis",
+      "@editor-clone/builder-export",
+      "@editor-clone/builder-manifest",
+      "@editor-clone/builder-preview",
+      "@editor-clone/builder-resolver",
+      "@editor-clone/builder-ui"
+    ],
+    "@editor-clone-app/playground": [
+      "@editor-clone-app/editor-builder",
+      "@editor-clone/ai-chat",
+      "@editor-clone/ai-core",
+      "@editor-clone/ai-quick-actions",
+      "@editor-clone/ai-review",
+      "@editor-clone/ai-translate",
+      "@editor-clone/alignment",
+      "@editor-clone/asset-manager",
+      "@editor-clone/basic-styles",
+      "@editor-clone/block-quote",
+      "@editor-clone/bookmark",
+      "@editor-clone/classic-editor",
+      "@editor-clone/cloud-services-client",
+      "@editor-clone/code-block",
+      "@editor-clone/collaboration-core",
+      "@editor-clone/comments",
+      "@editor-clone/core",
+      "@editor-clone/document-title",
+      "@editor-clone/email-helper",
+      "@editor-clone/engine",
+      "@editor-clone/export-pdf",
+      "@editor-clone/export-word",
+      "@editor-clone/full-page-html",
+      "@editor-clone/general-html-support",
+      "@editor-clone/heading",
+      "@editor-clone/headless-editor",
+      "@editor-clone/horizontal-line",
+      "@editor-clone/html-comment",
+      "@editor-clone/html-embed",
+      "@editor-clone/image",
+      "@editor-clone/import-word",
+      "@editor-clone/indent",
+      "@editor-clone/json-data",
+      "@editor-clone/line-height",
+      "@editor-clone/link",
+      "@editor-clone/list",
+      "@editor-clone/list-properties",
+      "@editor-clone/media-embed",
+      "@editor-clone/media-embed-resize",
+      "@editor-clone/mention",
+      "@editor-clone/multi-level-list",
+      "@editor-clone/paragraph",
+      "@editor-clone/real-time-collaboration",
+      "@editor-clone/revision-history",
+      "@editor-clone/source-editing",
+      "@editor-clone/static-renderer",
+      "@editor-clone/style",
+      "@editor-clone/table",
+      "@editor-clone/text-part-language",
+      "@editor-clone/track-changes",
+      "@editor-clone/upload-adapter-base64",
+      "@editor-clone/upload-adapter-simple",
+      "@editor-clone/upload-adapter-uploadcare-like",
+      "@editor-clone/utils",
+      "@editor-clone/word-count"
+    ],
+    "@editor-clone-example/react-basic": ["@editor-clone/basic-styles", "@editor-clone/paragraph", "@editor-clone/react"],
+    "@editor-clone-example/vue-basic": ["@editor-clone/basic-styles", "@editor-clone/paragraph", "@editor-clone/vue"],
+    "@editor-clone/admonition": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/ai-chat": [
+      "@editor-clone/ai-core",
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/typing",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/ai-core": [],
+    "@editor-clone/ai-gateway": [],
+    "@editor-clone/ai-assistant": ["@editor-clone/core", "@editor-clone/engine", "@editor-clone/utils"],
+    "@editor-clone/ai-quick-actions": [
+      "@editor-clone/ai-core",
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/typing",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/ai-review": [
+      "@editor-clone/ai-core",
+      "@editor-clone/comments",
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/track-changes",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/ai-translate": [
+      "@editor-clone/ai-core",
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/track-changes",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/alignment": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/asset-manager": [
+      "@editor-clone/core",
+      "@editor-clone/image",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/asset-server": [],
+    "@editor-clone/auto-text-transform": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/autoformat": [
+      "@editor-clone/basic-styles",
+      "@editor-clone/code-block",
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/heading",
+      "@editor-clone/paragraph",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/basic-styles": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/block-quote": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/block-selection": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/utils",
+      "@editor-clone/widget"
+    ],
+    "@editor-clone/block-toolbar": [
+      "@editor-clone/block-selection",
+      "@editor-clone/core",
+      "@editor-clone/drag-handle",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/bookmark": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/builder-analysis": ["@editor-clone/builder-manifest", "@editor-clone/builder-resolver"],
+    "@editor-clone/builder-export": ["@editor-clone/builder-manifest", "@editor-clone/builder-resolver"],
+    "@editor-clone/builder-manifest": [],
+    "@editor-clone/builder-preview": [
+      "@editor-clone/builder-manifest",
+      "@editor-clone/builder-resolver",
+      "@editor-clone/classic-editor",
+      "@editor-clone/headless-editor",
+      "@editor-clone/ui"
+    ],
+    "@editor-clone/builder-resolver": ["@editor-clone/builder-manifest"],
+    "@editor-clone/builder-ui": [
+      "@editor-clone/builder-analysis",
+      "@editor-clone/builder-export",
+      "@editor-clone/builder-manifest",
+      "@editor-clone/builder-resolver"
+    ],
+    "@editor-clone/classic-editor": [
+      "@editor-clone/admonition",
+      "@editor-clone/alignment",
+      "@editor-clone/auto-text-transform",
+      "@editor-clone/autoformat",
+      "@editor-clone/basic-styles",
+      "@editor-clone/block-quote",
+      "@editor-clone/block-selection",
+      "@editor-clone/block-toolbar",
+      "@editor-clone/bookmark",
+      "@editor-clone/clipboard",
+      "@editor-clone/code-block",
+      "@editor-clone/color",
+      "@editor-clone/command-palette",
+      "@editor-clone/content-minimap",
+      "@editor-clone/contextual-toolbar",
+      "@editor-clone/core",
+      "@editor-clone/details",
+      "@editor-clone/diagram",
+      "@editor-clone/document-outline",
+      "@editor-clone/drag-handle",
+      "@editor-clone/emoji",
+      "@editor-clone/engine",
+      "@editor-clone/enter",
+      "@editor-clone/find-and-replace",
+      "@editor-clone/floating-toolbar",
+      "@editor-clone/font",
+      "@editor-clone/footnote",
+      "@editor-clone/gap-cursor",
+      "@editor-clone/hard-break",
+      "@editor-clone/heading",
+      "@editor-clone/highlight",
+      "@editor-clone/horizontal-line",
+      "@editor-clone/image",
+      "@editor-clone/image-caption",
+      "@editor-clone/image-resize",
+      "@editor-clone/image-style",
+      "@editor-clone/indent",
+      "@editor-clone/insert-date-time",
+      "@editor-clone/invisible-characters",
+      "@editor-clone/line-height",
+      "@editor-clone/link",
+      "@editor-clone/list",
+      "@editor-clone/list-properties",
+      "@editor-clone/math",
+      "@editor-clone/multi-level-list",
+      "@editor-clone/page-break",
+      "@editor-clone/pagination",
+      "@editor-clone/paragraph",
+      "@editor-clone/paste-from-office",
+      "@editor-clone/placeholder",
+      "@editor-clone/remove-format",
+      "@editor-clone/rich-embed-card",
+      "@editor-clone/select-all",
+      "@editor-clone/show-blocks",
+      "@editor-clone/special-characters",
+      "@editor-clone/style",
+      "@editor-clone/table",
+      "@editor-clone/table-of-contents",
+      "@editor-clone/todo-list",
+      "@editor-clone/trailing-node",
+      "@editor-clone/typing",
+      "@editor-clone/ui",
+      "@editor-clone/undo",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/clipboard": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/typing",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/cloud-services-client": ["@editor-clone/collaboration-core"],
+    "@editor-clone/code-block": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/collaboration-core": ["@editor-clone/engine", "@editor-clone/utils"],
+    "@editor-clone/collaboration-server": ["@editor-clone/collaboration-core", "@editor-clone/engine"],
+    "@editor-clone/color": [
+      "@editor-clone/basic-styles",
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/font",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/command-palette": ["@editor-clone/core", "@editor-clone/ui", "@editor-clone/utils"],
+    "@editor-clone/comments": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/content-minimap": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/contextual-toolbar": ["@editor-clone/core", "@editor-clone/engine", "@editor-clone/paragraph", "@editor-clone/ui"],
+    "@editor-clone/core": ["@editor-clone/engine", "@editor-clone/utils"],
+    "@editor-clone/details": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/diagnostics": ["@editor-clone/core", "@editor-clone/engine"],
+    "@editor-clone/diagram": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils",
+      "@editor-clone/widget"
+    ],
+    "@editor-clone/document-outline": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/document-title": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/full-page-html",
+      "@editor-clone/heading",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/drag-handle": [
+      "@editor-clone/block-selection",
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/email-helper": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/table",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/emoji": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/typing",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/engine": ["@editor-clone/utils"],
+    "@editor-clone/enter": ["@editor-clone/core", "@editor-clone/engine", "@editor-clone/paragraph", "@editor-clone/utils"],
+    "@editor-clone/export-pdf": ["@editor-clone/core"],
+    "@editor-clone/export-server": [],
+    "@editor-clone/export-word": ["@editor-clone/core"],
+    "@editor-clone/find-and-replace": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/find-replace": ["@editor-clone/core", "@editor-clone/engine", "@editor-clone/utils"],
+    "@editor-clone/floating-toolbar": ["@editor-clone/core", "@editor-clone/engine", "@editor-clone/paragraph", "@editor-clone/ui"],
+    "@editor-clone/font": [
+      "@editor-clone/basic-styles",
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/footnote": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/full-page-html": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/gap-cursor": ["@editor-clone/core", "@editor-clone/engine", "@editor-clone/paragraph", "@editor-clone/utils"],
+    "@editor-clone/general-html-support": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/hard-break": ["@editor-clone/core", "@editor-clone/engine", "@editor-clone/paragraph", "@editor-clone/utils"],
+    "@editor-clone/heading": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/headless-editor": [
+      "@editor-clone/basic-styles",
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/enter",
+      "@editor-clone/paragraph",
+      "@editor-clone/typing",
+      "@editor-clone/undo",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/highlight": [
+      "@editor-clone/basic-styles",
+      "@editor-clone/color",
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/font",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/horizontal-line": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/html-comment": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/html-embed": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/general-html-support",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils",
+      "@editor-clone/widget"
+    ],
+    "@editor-clone/image": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/link",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils",
+      "@editor-clone/widget"
+    ],
+    "@editor-clone/image-caption": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/image",
+      "@editor-clone/link",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/image-resize": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/image",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils",
+      "@editor-clone/widget"
+    ],
+    "@editor-clone/image-style": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/image",
+      "@editor-clone/image-resize",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/import-server": [],
+    "@editor-clone/import-word": ["@editor-clone/core"],
+    "@editor-clone/indent": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/insert-date-time": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/typing",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/invisible-characters": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/json-data": [
+      "@editor-clone/engine",
+      "@editor-clone/headless-editor",
+      "@editor-clone/static-renderer",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/line-height": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/link": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/list": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/list-properties": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/list",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/markdown-gfm": [
+      "@editor-clone/clipboard",
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/math": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils",
+      "@editor-clone/widget"
+    ],
+    "@editor-clone/media-embed": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils",
+      "@editor-clone/widget"
+    ],
+    "@editor-clone/media-embed-resize": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/media-embed",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/undo",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/mention": [
+      "@editor-clone/comments",
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/typing",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/mentions": ["@editor-clone/core", "@editor-clone/engine", "@editor-clone/utils"],
+    "@editor-clone/minimap": ["@editor-clone/core", "@editor-clone/engine", "@editor-clone/utils"],
+    "@editor-clone/multi-level-list": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/list",
+      "@editor-clone/list-properties",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/page-break": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils",
+      "@editor-clone/widget"
+    ],
+    "@editor-clone/pagination": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/paragraph": ["@editor-clone/core", "@editor-clone/engine", "@editor-clone/ui", "@editor-clone/utils"],
+    "@editor-clone/paste-from-office": ["@editor-clone/clipboard", "@editor-clone/core", "@editor-clone/utils"],
+    "@editor-clone/placeholder": ["@editor-clone/core", "@editor-clone/engine", "@editor-clone/paragraph", "@editor-clone/utils"],
+    "@editor-clone/react": ["@editor-clone/headless-editor"],
+    "@editor-clone/real-time-collaboration": [
+      "@editor-clone/cloud-services-client",
+      "@editor-clone/collaboration-core",
+      "@editor-clone/engine",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/remove-format": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/revision-history": ["@editor-clone/core", "@editor-clone/paragraph", "@editor-clone/ui", "@editor-clone/utils"],
+    "@editor-clone/rich-embed-card": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils",
+      "@editor-clone/widget"
+    ],
+    "@editor-clone/select-all": ["@editor-clone/core", "@editor-clone/engine", "@editor-clone/utils"],
+    "@editor-clone/show-blocks": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/source-editing": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/special-characters": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/typing",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/static-renderer": ["@editor-clone/core", "@editor-clone/engine", "@editor-clone/headless-editor"],
+    "@editor-clone/style": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/heading",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/table": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/table-of-contents": [
+      "@editor-clone/core",
+      "@editor-clone/document-outline",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils",
+      "@editor-clone/widget"
+    ],
+    "@editor-clone/text-part-language": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/template": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/theme-lark": [],
+    "@editor-clone/todo-list": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/list",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/track-changes": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/typing",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/trailing-node": ["@editor-clone/core", "@editor-clone/engine", "@editor-clone/paragraph", "@editor-clone/utils"],
+    "@editor-clone/typing": ["@editor-clone/core", "@editor-clone/engine", "@editor-clone/paragraph", "@editor-clone/utils"],
+    "@editor-clone/ui": ["@editor-clone/core", "@editor-clone/utils"],
+    "@editor-clone/undo": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ],
+    "@editor-clone/upload-adapter-base64": ["@editor-clone/core", "@editor-clone/image"],
+    "@editor-clone/upload-adapter-simple": ["@editor-clone/core", "@editor-clone/image"],
+    "@editor-clone/upload-adapter-uploadcare-like": ["@editor-clone/core", "@editor-clone/image"],
+    "@editor-clone/utils": [],
+    "@editor-clone/vue": ["@editor-clone/headless-editor"],
+    "@editor-clone/widget": ["@editor-clone/core", "@editor-clone/engine", "@editor-clone/ui", "@editor-clone/utils"],
+    "@editor-clone/word-count": [
+      "@editor-clone/core",
+      "@editor-clone/engine",
+      "@editor-clone/paragraph",
+      "@editor-clone/ui",
+      "@editor-clone/utils"
+    ]
+  },
+  "$comment_featurePackageAllowedDeps_removed": "Removed in favor of explicit per-package `allow` entries. Every @editor-clone/* package must now declare its cross-package dependencies explicitly; unlisted packages are rejected by no-internal-imports.cjs.",
+  "frameworkAdaptersForbiddenIn": ["react", "vue", "angular", "svelte"]
+}

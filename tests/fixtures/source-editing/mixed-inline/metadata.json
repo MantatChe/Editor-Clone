@@ -1,0 +1,8 @@
+{
+  "source": "source-editing",
+  "generator": "synthetic-html",
+  "created": "2026-06-13",
+  "license": "MIT",
+  "category": "mixed-inline",
+  "notes": "Source editing preserves inline semantic HTML."
+}

@@ -1,0 +1,15 @@
+{
+  "name": "korean-syllable-overwrite",
+  "description": "Korean syllable build-and-replace",
+  "events": [
+    { "type": "compositionstart" },
+    { "type": "compositionupdate", "data": "ㅎ" },
+    { "type": "compositionupdate", "data": "하" },
+    { "type": "compositionupdate", "data": "한" },
+    { "type": "compositionupdate", "data": "한글" },
+    { "type": "compositionend", "data": "한글" }
+  ],
+  "expectedModelJson": {
+    "text": "한글"
+  }
+}

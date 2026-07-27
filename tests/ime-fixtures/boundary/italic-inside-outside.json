@@ -1,0 +1,16 @@
+{
+  "name": "italic-inside-outside",
+  "description": "Cursor inside italic run; composition lands inside with italic preserved",
+  "initialModel": [
+    { "text": "ab", "attributes": { "italic": true } },
+    { "text": "cd", "attributes": { "italic": true } }
+  ],
+  "events": [
+    { "type": "compositionstart" },
+    { "type": "compositionupdate", "data": "x" },
+    { "type": "compositionend", "data": "测试" }
+  ],
+  "expectedModelJson": {
+    "children": [{ "text": "abcd测试", "attributes": { "italic": true } }]
+  }
+}

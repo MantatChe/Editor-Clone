@@ -1,0 +1,11 @@
+{
+  "name": "android-update-only",
+  "description": "Chrome Android stray compositionupdate without prior compositionstart",
+  "events": [
+    { "type": "compositionupdate", "data": "안" },
+    { "type": "compositionend", "data": "안녕" }
+  ],
+  "expectedModelJson": {
+    "text": "안녕"
+  }
+}

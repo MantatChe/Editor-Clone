@@ -1,0 +1,46 @@
+/* SPDX-License-Identifier: MIT */
+:root {
+	font-family: ui-sans-serif, system-ui, sans-serif;
+	color-scheme: light dark;
+}
+
+body {
+	margin: 0;
+	padding: 2rem;
+}
+
+main {
+	max-width: 54rem;
+	margin-inline: auto;
+	line-height: 1.55;
+}
+
+.editor {
+	min-height: 9rem;
+	padding: 1rem;
+	border: 1px solid color-mix(in oklab, CanvasText 30%, transparent);
+	border-radius: 0.75rem;
+	background: color-mix(in oklab, Canvas 94%, CanvasText 6%);
+}
+
+.controls {
+	display: flex;
+	gap: 0.5rem;
+	margin-block: 1rem;
+}
+
+button {
+	font: inherit;
+}
+
+.state {
+	display: grid;
+	gap: 0.5rem;
+}
+
+output {
+	white-space: pre-wrap;
+	background: color-mix(in oklab, CanvasText 10%, transparent);
+	padding: 0.75rem;
+	border-radius: 0.5rem;
+}

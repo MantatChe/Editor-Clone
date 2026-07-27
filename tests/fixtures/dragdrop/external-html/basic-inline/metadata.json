@@ -1,0 +1,8 @@
+{
+  "source": "dragdrop-external",
+  "generator": "synthetic-html-drop",
+  "created": "2026-06-12",
+  "license": "MIT",
+  "category": "external-html",
+  "notes": "External HTML drop routed through P7-S01 import pipeline."
+}

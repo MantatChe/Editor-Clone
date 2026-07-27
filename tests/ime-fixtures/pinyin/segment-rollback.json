@@ -1,0 +1,25 @@
+{
+  "name": "pinyin-segment-rollback",
+  "description": "pinyin-segment-rollback",
+  "initialModel": [],
+  "events": [
+    {
+      "type": "compositionstart"
+    },
+    {
+      "type": "compositionupdate",
+      "data": "hao"
+    },
+    {
+      "type": "beforeinput",
+      "inputType": "deleteContentBackward"
+    },
+    {
+      "type": "compositionend",
+      "data": "好"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "好"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "japanese-katakana",
+  "description": "japanese-katakana",
+  "initialModel": [],
+  "events": [
+    {
+      "type": "compositionstart"
+    },
+    {
+      "type": "compositionend",
+      "data": "カタ"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "カタ"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "source": "markdown-io",
+  "generator": "synthetic-markdown-gfm",
+  "created": "2026-06-13",
+  "license": "MIT",
+  "category": "gfm-tasks",
+  "notes": "GFM task list round-trip when TodoList plugin is loaded."
+}

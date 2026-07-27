@@ -1,0 +1,29 @@
+{
+  "name": "sogou-cursor-segment",
+  "description": "sogou-cursor-segment",
+  "initialModel": [
+    {
+      "text": "pre "
+    }
+  ],
+  "events": [
+    {
+      "type": "compositionstart"
+    },
+    {
+      "type": "compositionupdate",
+      "data": "zh"
+    },
+    {
+      "type": "compositionupdate",
+      "data": "zho"
+    },
+    {
+      "type": "compositionend",
+      "data": "中"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "pre 中"
+  }
+}

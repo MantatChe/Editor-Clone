@@ -1,0 +1,14 @@
+{
+  "name": "korean-hangul-jamo",
+  "description": "Hangul jamo composition: ㅎ → 하 → 한",
+  "events": [
+    { "type": "compositionstart" },
+    { "type": "compositionupdate", "data": "ㅎ" },
+    { "type": "compositionupdate", "data": "하" },
+    { "type": "compositionupdate", "data": "한" },
+    { "type": "compositionend", "data": "한" }
+  ],
+  "expectedModelJson": {
+    "text": "한"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "@editor-clone/contextual-toolbar",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Contextual widget toolbar for selected table, image, media, details, and math widgets (P20-S03).",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@editor-clone/core": "workspace:*",
+    "@editor-clone/engine": "workspace:*",
+    "@editor-clone/paragraph": "workspace:*",
+    "@editor-clone/ui": "workspace:*"
+  },
+  "devDependencies": {
+    "@editor-clone/basic-styles": "workspace:*",
+    "@editor-clone/details": "workspace:*",
+    "@editor-clone/heading": "workspace:*",
+    "@editor-clone/image": "workspace:*",
+    "@editor-clone/image-caption": "workspace:*",
+    "@editor-clone/image-style": "workspace:*",
+    "@editor-clone/math": "workspace:*",
+    "@editor-clone/media-embed": "workspace:*",
+    "@editor-clone/table": "workspace:*",
+    "vitest": "^4.1.8"
+  }
+}

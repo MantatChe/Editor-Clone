@@ -1,0 +1,13 @@
+{
+  "name": "vietnamese-telex",
+  "description": "Telex compose: 'a' + 'a' → â",
+  "events": [
+    { "type": "compositionstart" },
+    { "type": "compositionupdate", "data": "a" },
+    { "type": "compositionupdate", "data": "aa" },
+    { "type": "compositionend", "data": "â" }
+  ],
+  "expectedModelJson": {
+    "text": "â"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "pinyin-multi-char",
+  "description": "Multi-character Pinyin commit: 'nihao' → 你好",
+  "events": [
+    { "type": "compositionstart" },
+    { "type": "compositionupdate", "data": "n" },
+    { "type": "compositionupdate", "data": "ni" },
+    { "type": "compositionupdate", "data": "nih" },
+    { "type": "compositionupdate", "data": "niha" },
+    { "type": "compositionupdate", "data": "nihao" },
+    { "type": "compositionend", "data": "你好" }
+  ],
+  "expectedModelJson": {
+    "text": "你好"
+  }
+}

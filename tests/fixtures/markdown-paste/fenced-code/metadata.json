@@ -1,0 +1,9 @@
+{
+  "source": "markdown-paste",
+  "generator": "synthetic-markdown",
+  "created": "2026-06-12",
+  "license": "MIT",
+  "category": "fenced-code",
+  "lossy": true,
+  "reason": "Block-level fenced code is inserted after the empty paragraph at the paste caret."
+}

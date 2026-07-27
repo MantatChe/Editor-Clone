@@ -1,0 +1,130 @@
+{
+  "name": "@editor-clone/classic-editor",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Classic editor with toolbar and editable (P0-S12).",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./runtime": {
+      "types": "./dist/runtime.d.ts",
+      "import": "./dist/runtime.js",
+      "require": "./dist/runtime.cjs"
+    },
+    "./developerplugins": {
+      "types": "./dist/developerplugins.d.ts",
+      "import": "./dist/developerplugins.js",
+      "require": "./dist/developerplugins.cjs"
+    },
+    "./plugins": {
+      "types": "./dist/plugins.d.ts",
+      "import": "./dist/plugins.js",
+      "require": "./dist/plugins.cjs"
+    },
+    "./developerconfig": {
+      "types": "./dist/developerconfig.d.ts",
+      "import": "./dist/developerconfig.js",
+      "require": "./dist/developerconfig.cjs"
+    },
+    "./defaulttoolbar": {
+      "types": "./dist/defaulttoolbar.d.ts",
+      "import": "./dist/defaulttoolbar.js",
+      "require": "./dist/defaulttoolbar.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@editor-clone/admonition": "workspace:*",
+    "@editor-clone/alignment": "workspace:*",
+    "@editor-clone/auto-text-transform": "workspace:*",
+    "@editor-clone/autoformat": "workspace:*",
+    "@editor-clone/basic-styles": "workspace:*",
+    "@editor-clone/block-quote": "workspace:*",
+    "@editor-clone/block-selection": "workspace:*",
+    "@editor-clone/block-toolbar": "workspace:*",
+    "@editor-clone/bookmark": "workspace:*",
+    "@editor-clone/clipboard": "workspace:*",
+    "@editor-clone/code-block": "workspace:*",
+    "@editor-clone/color": "workspace:*",
+    "@editor-clone/command-palette": "workspace:*",
+    "@editor-clone/content-minimap": "workspace:*",
+    "@editor-clone/contextual-toolbar": "workspace:*",
+    "@editor-clone/core": "workspace:*",
+    "@editor-clone/details": "workspace:*",
+    "@editor-clone/diagram": "workspace:*",
+    "@editor-clone/document-outline": "workspace:*",
+    "@editor-clone/drag-handle": "workspace:*",
+    "@editor-clone/emoji": "workspace:*",
+    "@editor-clone/engine": "workspace:*",
+    "@editor-clone/enter": "workspace:*",
+    "@editor-clone/find-and-replace": "workspace:*",
+    "@editor-clone/floating-toolbar": "workspace:*",
+    "@editor-clone/font": "workspace:*",
+    "@editor-clone/footnote": "workspace:*",
+    "@editor-clone/gap-cursor": "workspace:*",
+    "@editor-clone/hard-break": "workspace:*",
+    "@editor-clone/heading": "workspace:*",
+    "@editor-clone/highlight": "workspace:*",
+    "@editor-clone/horizontal-line": "workspace:*",
+    "@editor-clone/image": "workspace:*",
+    "@editor-clone/image-caption": "workspace:*",
+    "@editor-clone/image-resize": "workspace:*",
+    "@editor-clone/image-style": "workspace:*",
+    "@editor-clone/indent": "workspace:*",
+    "@editor-clone/insert-date-time": "workspace:*",
+    "@editor-clone/invisible-characters": "workspace:*",
+    "@editor-clone/line-height": "workspace:*",
+    "@editor-clone/link": "workspace:*",
+    "@editor-clone/list": "workspace:*",
+    "@editor-clone/list-properties": "workspace:*",
+    "@editor-clone/math": "workspace:*",
+    "@editor-clone/multi-level-list": "workspace:*",
+    "@editor-clone/page-break": "workspace:*",
+    "@editor-clone/pagination": "workspace:*",
+    "@editor-clone/paragraph": "workspace:*",
+    "@editor-clone/paste-from-office": "workspace:*",
+    "@editor-clone/placeholder": "workspace:*",
+    "@editor-clone/remove-format": "workspace:*",
+    "@editor-clone/rich-embed-card": "workspace:*",
+    "@editor-clone/select-all": "workspace:*",
+    "@editor-clone/show-blocks": "workspace:*",
+    "@editor-clone/special-characters": "workspace:*",
+    "@editor-clone/style": "workspace:*",
+    "@editor-clone/table": "workspace:*",
+    "@editor-clone/table-of-contents": "workspace:*",
+    "@editor-clone/todo-list": "workspace:*",
+    "@editor-clone/trailing-node": "workspace:*",
+    "@editor-clone/typing": "workspace:*",
+    "@editor-clone/ui": "workspace:*",
+    "@editor-clone/undo": "workspace:*",
+    "@editor-clone/utils": "workspace:*",
+    "@editor-clone/widget": "workspace:*"
+  },
+  "devDependencies": {
+    "@editor-clone/text-part-language": "workspace:*"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "japanese-kanji-roundtrip",
+  "description": "japanese-kanji-roundtrip",
+  "initialModel": [
+    {
+      "text": "日"
+    }
+  ],
+  "events": [
+    {
+      "type": "compositionstart"
+    },
+    {
+      "type": "compositionend",
+      "data": "本"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "日本"
+  }
+}

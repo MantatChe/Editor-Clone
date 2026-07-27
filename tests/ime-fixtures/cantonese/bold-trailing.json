@@ -1,0 +1,31 @@
+{
+  "name": "cantonese-bold-trailing",
+  "description": "cantonese-bold-trailing",
+  "initialModel": [
+    {
+      "text": "粵",
+      "attributes": {
+        "bold": true
+      }
+    }
+  ],
+  "events": [
+    {
+      "type": "compositionstart"
+    },
+    {
+      "type": "compositionend",
+      "data": "語"
+    }
+  ],
+  "expectedModelJson": {
+    "children": [
+      {
+        "text": "粵語",
+        "attributes": {
+          "bold": true
+        }
+      }
+    ]
+  }
+}

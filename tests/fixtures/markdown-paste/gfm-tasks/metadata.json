@@ -1,0 +1,8 @@
+{
+  "source": "markdown-paste",
+  "generator": "synthetic-markdown-gfm",
+  "created": "2026-06-12",
+  "license": "MIT",
+  "category": "gfm-tasks",
+  "notes": "GFM task list marker mapped through todo-list upcast when plugin is loaded."
+}

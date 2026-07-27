@@ -1,0 +1,17 @@
+{
+  "name": "japanese-hiragana-only",
+  "description": "japanese-hiragana-only",
+  "initialModel": [],
+  "events": [
+    {
+      "type": "compositionstart"
+    },
+    {
+      "type": "compositionend",
+      "data": "あい"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "あい"
+  }
+}

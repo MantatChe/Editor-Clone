@@ -1,0 +1,21 @@
+{
+  "name": "pinyin-candidate-pick",
+  "description": "pinyin-candidate-pick",
+  "initialModel": [],
+  "events": [
+    {
+      "type": "compositionstart"
+    },
+    {
+      "type": "compositionupdate",
+      "data": "zh"
+    },
+    {
+      "type": "compositionend",
+      "data": "中"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "中"
+  }
+}

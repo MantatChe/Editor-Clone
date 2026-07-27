@@ -1,0 +1,36 @@
+# SPDX-License-Identifier: MIT
+name: Update Visual Baselines (Linux)
+
+# One-shot helper: run on ubuntu-latest, download the artifact, commit *-chromium-linux.png
+# files under apps/e2e/tests/p-visual.spec.ts-snapshots/, then merge to main.
+# CI visual gate (test.yml → visual-regression) expects Linux baselines only.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  update:
+    name: Regenerate p-visual Linux snapshots
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: pnpm exec playwright install --with-deps chromium
+      # First pass writes missing *-chromium-linux.png files but exits non-zero; second pass verifies.
+      - run: pnpm test:regression:browser -- --update-snapshots || true
+      - run: pnpm test:regression:browser -- --update-snapshots
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux-visual-baselines
+          path: apps/e2e/tests/p-visual.spec.ts-snapshots/*-chromium-linux.png
+          if-no-files-found: error

@@ -1,0 +1,32 @@
+{
+  "name": "plain-after-bold",
+  "description": "plain-after-bold",
+  "initialModel": [
+    {
+      "text": "b",
+      "attributes": {
+        "bold": true
+      }
+    }
+  ],
+  "events": [
+    {
+      "type": "beforeinput",
+      "inputType": "insertText",
+      "data": "c"
+    }
+  ],
+  "expectedModelJson": {
+    "children": [
+      {
+        "text": "b",
+        "attributes": {
+          "bold": true
+        }
+      },
+      {
+        "text": "c"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "japanese-three-stage",
+  "description": "Three-stage romaji → hiragana → kanji",
+  "events": [
+    { "type": "compositionstart" },
+    { "type": "compositionupdate", "data": "n" },
+    { "type": "compositionupdate", "data": "ni" },
+    { "type": "compositionupdate", "data": "に" },
+    { "type": "compositionupdate", "data": "日" },
+    { "type": "compositionend", "data": "日本" }
+  ],
+  "expectedModelJson": {
+    "text": "日本"
+  }
+}

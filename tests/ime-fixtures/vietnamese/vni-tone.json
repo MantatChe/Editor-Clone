@@ -1,0 +1,17 @@
+{
+  "name": "vietnamese-vni-tone",
+  "description": "vietnamese-vni-tone",
+  "initialModel": [],
+  "events": [
+    {
+      "type": "compositionstart"
+    },
+    {
+      "type": "compositionend",
+      "data": "ế"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "ế"
+  }
+}

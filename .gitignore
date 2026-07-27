@@ -1,0 +1,35 @@
+node_modules/
+.pnpm-store/
+dist/
+.turbo/
+coverage/
+.licenses.*.json
+reports/
+artifacts/
+output/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+playwright-report/
+test-results/
+# Local macOS visual baselines — CI truth is *-chromium-linux.png (see .github/workflows/test.yml)
+apps/e2e/tests/**/*-chromium-darwin.png
+*.tsbuildinfo
+.changeset/*-tmp.md
+
+# tsup temporary bundled config files produced during local build/config loading.
+**/tsup.config.bundled_*.mjs
+
+# api-extractor intermediate working dir (the final report lives in etc/)
+**/temp/
+
+# Claude/AI tool sidecars never get committed
+.claude/
+
+# Local ReferenceEditor corpus (used by similarity scanner; must NEVER enter git)
+reference-editor/
+reference-editor-corpus/

@@ -1,0 +1,24 @@
+# SPDX-License-Identifier: MIT
+# Dev laptop: Docker Desktop isolates the runner from your host checkout.
+#
+#   tools/compliance/start-docker.sh
+#
+# GitHub repo settings (after first start):
+#   Variable HAS_COMPLIANCE_RUNNER = true
+#   Secret   ReferenceEditor_CORPUS_PATH     = /corpus   ← path inside this container, not on macOS
+
+services:
+  compliance-runner:
+    build: .
+    platform: linux/amd64
+    environment:
+      GITHUB_RUNNER_TOKEN: ${GITHUB_RUNNER_TOKEN:?run start-docker.sh — it fetches a fresh token}
+      RUNNER_EPHEMERAL: ${RUNNER_EPHEMERAL:-false}
+      ReferenceEditor_CORPUS_PATH: /corpus
+    volumes:
+      - ${COMPLIANCE_CORPUS_HOST_PATH:?set by start-docker.sh}:/corpus:ro
+      - compliance-runner-state:/runner
+    restart: unless-stopped
+
+volumes:
+  compliance-runner-state:

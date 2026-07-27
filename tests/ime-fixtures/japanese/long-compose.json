@@ -1,0 +1,25 @@
+{
+  "name": "japanese-long-compose",
+  "description": "japanese-long-compose",
+  "initialModel": [],
+  "events": [
+    {
+      "type": "compositionstart"
+    },
+    {
+      "type": "compositionupdate",
+      "data": "と"
+    },
+    {
+      "type": "compositionupdate",
+      "data": "東京"
+    },
+    {
+      "type": "compositionend",
+      "data": "東京"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "東京"
+  }
+}

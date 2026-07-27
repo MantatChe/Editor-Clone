@@ -1,0 +1,19 @@
+{
+  "name": "safari-autocorrect",
+  "description": "Safari insertReplacementText autocorrect (no composition)",
+  "events": [
+    {
+      "type": "beforeinput",
+      "inputType": "insertReplacementText",
+      "data": "their"
+    },
+    {
+      "type": "input",
+      "inputType": "insertReplacementText",
+      "data": "their"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "their"
+  }
+}

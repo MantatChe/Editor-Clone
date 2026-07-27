@@ -1,0 +1,13 @@
+{
+  "name": "bold-trailing",
+  "description": "Cursor at the END of a bold run; IME-typed Pinyin must inherit bold:true.",
+  "initialModel": [{ "text": "abc", "attributes": { "bold": true } }],
+  "events": [
+    { "type": "compositionstart" },
+    { "type": "compositionupdate", "data": "n" },
+    { "type": "compositionend", "data": "你" }
+  ],
+  "expectedModelJson": {
+    "children": [{ "text": "abc你", "attributes": { "bold": true } }]
+  }
+}

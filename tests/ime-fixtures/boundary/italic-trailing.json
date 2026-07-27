@@ -1,0 +1,14 @@
+{
+  "name": "italic-trailing",
+  "description": "Cursor at the END of an italic run; IME-typed Japanese must inherit italic:true.",
+  "initialModel": [{ "text": "hello ", "attributes": { "italic": true } }],
+  "events": [
+    { "type": "compositionstart" },
+    { "type": "compositionupdate", "data": "i" },
+    { "type": "compositionupdate", "data": "ia" },
+    { "type": "compositionend", "data": "私" }
+  ],
+  "expectedModelJson": {
+    "children": [{ "text": "hello 私", "attributes": { "italic": true } }]
+  }
+}

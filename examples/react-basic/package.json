@@ -1,0 +1,28 @@
+{
+  "name": "@editor-clone-example/react-basic",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "P21-S02 React basic example for the Editor Clone headless editor adapter.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4291 --strictPort",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test:browser": "playwright test --config playwright.config.ts --project=chromium"
+  },
+  "dependencies": {
+    "@editor-clone/basic-styles": "workspace:*",
+    "@editor-clone/paragraph": "workspace:*",
+    "@editor-clone/react": "workspace:*",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.16"
+  }
+}

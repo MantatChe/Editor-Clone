@@ -1,0 +1,21 @@
+{
+  "name": "japanese-mixed-kana-kanji",
+  "description": "japanese-mixed-kana-kanji",
+  "initialModel": [],
+  "events": [
+    {
+      "type": "compositionstart"
+    },
+    {
+      "type": "compositionupdate",
+      "data": "に"
+    },
+    {
+      "type": "compositionend",
+      "data": "日本"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "日本"
+  }
+}

@@ -1,0 +1,242 @@
+# SPDX-License-Identifier: MIT
+name: Test
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+concurrency:
+  group: test-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+
+  typecheck:
+    name: Typecheck
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+
+  test:
+    name: Unit + Fixture Tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm test
+      - run: pnpm test:fixtures
+      - run: pnpm test:schema-regression
+
+  ime:
+    name: Gate 6 — IME Composition Regression
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm exec playwright install --with-deps
+      - run: pnpm test:ime
+
+  regression:
+    name: Gate 5a — Model Integration Regression
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Regression suite (excluding editor monkey)
+        run: pnpm exec vitest run --config vitest.regression.config.ts --exclude '**/editor-monkey.property.test.ts'
+      - name: Editor monkey property suite
+        run: pnpm exec vitest run --config vitest.regression.config.ts tests/regression/editor-monkey.property.test.ts --pool=forks --maxWorkers=1
+        env:
+          NODE_OPTIONS: --max-old-space-size=4096
+
+  visual-regression:
+    name: Gate 5b — Visual Regression (Linux baseline)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: pnpm exec playwright install --with-deps chromium
+      - run: pnpm test:regression:browser
+      - run: pnpm test:visual-regression
+      - name: Upload visual diff artifacts on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: visual-regression-diffs
+          path: |
+            apps/e2e/test-results/
+            **/*-chromium-linux-*-actual.png
+
+  browser-smoke:
+    name: Gate 7 — Browser Smoke
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: pnpm exec playwright install chromium --with-deps
+      - run: pnpm test:browser
+        env:
+          P_ALL_FEATURE_ROUNDS: 1
+          SMOKE_POINTER_ROUNDS: 1
+          TOOLBAR_MATRIX_ROUNDS: 1
+          P7_FEATURE_ROUNDS: 1
+          P8_FEATURE_ROUNDS: 1
+          P9_FEATURE_ROUNDS: 1
+          P10_FEATURE_ROUNDS: 1
+          P11_FEATURE_ROUNDS: 1
+          P12_FEATURE_ROUNDS: 1
+          P13_FEATURE_ROUNDS: 1
+          P14_FEATURE_ROUNDS: 1
+          P15_FEATURE_ROUNDS: 1
+          P16_FEATURE_ROUNDS: 1
+          P17_FEATURE_ROUNDS: 1
+          P18_FEATURE_ROUNDS: 1
+          P19_FEATURE_ROUNDS: 1
+          P20_FEATURE_ROUNDS: 1
+          P21_FEATURE_ROUNDS: 1
+      - run: pnpm test:p23-builder
+
+  qa-automation:
+    name: Gate 7c — Phase 22 QA Automation
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: pnpm exec playwright install chromium --with-deps
+      - run: pnpm test:p22-monkey
+        env:
+          P_MONKEY_SEQUENCES: 2
+          P_MONKEY_STEPS: 35
+          VIRTUAL_USER_RECORD_REQUIRE_COVERAGE: 0
+          VIRTUAL_USER_RECORD_STEPS: 30
+          P_MONKEY_PROBES: 0
+
+  effect-verification:
+    name: Gate 7d — Effect Verification (optional)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: pnpm exec playwright install chromium --with-deps
+      - run: pnpm test:effect-verification
+        env:
+          PLAYWRIGHT_TEST_TIMEOUT: 120000
+
+  pointer-qa-smoke:
+    name: Gate 7b — Pointer QA Smoke (1 round)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: pnpm exec playwright install chromium --with-deps
+      - run: pnpm test:pointer-qa
+        env:
+          P_ALL_FEATURE_ROUNDS: 1
+          SMOKE_POINTER_ROUNDS: 1
+          TOOLBAR_MATRIX_ROUNDS: 1
+          P7_FEATURE_ROUNDS: 1
+          P8_FEATURE_ROUNDS: 1
+          P9_FEATURE_ROUNDS: 1
+          P10_FEATURE_ROUNDS: 1
+          P11_FEATURE_ROUNDS: 1
+          P12_FEATURE_ROUNDS: 1
+          P13_FEATURE_ROUNDS: 1
+          P14_FEATURE_ROUNDS: 1
+          P15_FEATURE_ROUNDS: 1
+          P16_FEATURE_ROUNDS: 1
+          P17_FEATURE_ROUNDS: 1
+          P18_FEATURE_ROUNDS: 1
+          P19_FEATURE_ROUNDS: 1
+          P20_FEATURE_ROUNDS: 1
+          P21_FEATURE_ROUNDS: 1
+
+  api-extractor:
+    name: Public API Surface Lock
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: pnpm ci:api-extractor

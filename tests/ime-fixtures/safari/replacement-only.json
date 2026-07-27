@@ -1,0 +1,15 @@
+{
+  "name": "safari-replacement-only",
+  "description": "safari-replacement-only",
+  "initialModel": [],
+  "events": [
+    {
+      "type": "beforeinput",
+      "inputType": "insertReplacementText",
+      "data": "試"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "試"
+  }
+}

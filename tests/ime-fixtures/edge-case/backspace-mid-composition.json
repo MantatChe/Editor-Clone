@@ -1,0 +1,29 @@
+{
+  "name": "backspace-mid-composition",
+  "description": "backspace-mid-composition",
+  "initialModel": [
+    {
+      "text": "ab"
+    }
+  ],
+  "events": [
+    {
+      "type": "compositionstart"
+    },
+    {
+      "type": "compositionupdate",
+      "data": "x"
+    },
+    {
+      "type": "beforeinput",
+      "inputType": "deleteContentBackward"
+    },
+    {
+      "type": "compositionend",
+      "data": "c"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "abc"
+  }
+}

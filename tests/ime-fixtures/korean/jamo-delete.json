@@ -1,0 +1,25 @@
+{
+  "name": "korean-jamo-delete",
+  "description": "korean-jamo-delete",
+  "initialModel": [
+    {
+      "text": "한"
+    }
+  ],
+  "events": [
+    {
+      "type": "compositionstart"
+    },
+    {
+      "type": "compositionupdate",
+      "data": "ㅎ"
+    },
+    {
+      "type": "compositionend",
+      "data": "하"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "한하"
+  }
+}

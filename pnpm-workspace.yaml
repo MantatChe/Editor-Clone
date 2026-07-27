@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: MIT
+packages:
+  - 'packages/*'
+  - 'apps/*'
+  - 'servers/*'
+  - 'tools/*'
+  - 'examples/*'
+allowBuilds:
+  esbuild: set this to true or false

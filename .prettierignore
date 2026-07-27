@@ -1,0 +1,16 @@
+node_modules
+dist
+coverage
+.turbo
+.tmp
+pnpm-lock.yaml
+reports
+output
+*.api.md
+# tsup temporary bundled config files produced during local build/config loading.
+**/tsup.config.bundled_*.mjs
+# Fixture files are semantic test data: Prettier's HTML/markdown printers alter
+# whitespace and table padding in ways that change parse/round-trip semantics
+# (broke paragraph + markdown-gfm fixture tests). All extensions present in
+# fixtures dirs: html, json, md, mjs — none are hand-maintained source.
+**/fixtures/**

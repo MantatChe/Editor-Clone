@@ -1,0 +1,19 @@
+Editor Clone Project
+Copyright (c) 2026 Editor Clone contributors
+
+This product includes the following third-party software:
+
+dompurify (https://github.com/cure53/DOMPurify)
+Copyright (c) 2015 Mario Heiderich
+Licensed under the Apache License, Version 2.0 (elected from MPL-2.0 OR Apache-2.0 dual license)
+
+---
+
+Selection / input handling (clean-room, conceptual references only — no source copied):
+
+- W3C Input Events Level 2 — https://www.w3.org/TR/input-events-2/
+  (getTargetRanges, beforeinput ordering; W3C Document License)
+- WHATWG HTML — grouping content / contenteditable editing
+  https://html.spec.whatwg.org/
+- Unicode TR29 — grapheme cluster boundaries for delete-by-grapheme
+  https://www.unicode.org/reports/tr29/

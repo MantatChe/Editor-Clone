@@ -1,0 +1,23 @@
+{
+  "name": "dedup-composition-beforeinput",
+  "description": "compositionupdate interleaved with insertCompositionText beforeinput — text must appear once",
+  "events": [
+    { "type": "compositionstart" },
+    { "type": "compositionupdate", "data": "n" },
+    {
+      "type": "beforeinput",
+      "inputType": "insertCompositionText",
+      "data": "n"
+    },
+    { "type": "compositionupdate", "data": "ni" },
+    {
+      "type": "beforeinput",
+      "inputType": "insertCompositionText",
+      "data": "ni"
+    },
+    { "type": "compositionend", "data": "你" }
+  ],
+  "expectedModelJson": {
+    "text": "你"
+  }
+}

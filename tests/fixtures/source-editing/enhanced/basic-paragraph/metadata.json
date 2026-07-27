@@ -1,0 +1,8 @@
+{
+  "source": "source-editing-enhanced",
+  "generator": "synthetic-html",
+  "created": "2026-06-13",
+  "license": "MIT",
+  "category": "basic-paragraph",
+  "notes": "Enhanced source editing modal round-trip for a single paragraph."
+}

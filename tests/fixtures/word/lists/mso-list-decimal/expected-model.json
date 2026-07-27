@@ -1,0 +1,19 @@
+{
+  "root": [
+    {
+      "name": "list",
+      "children": [
+        {
+          "name": "listItem",
+          "attributes": { "listType": "numbered", "listIndent": 0 },
+          "text": "First item"
+        },
+        {
+          "name": "listItem",
+          "attributes": { "listType": "numbered", "listIndent": 0 },
+          "text": "Second item"
+        }
+      ]
+    }
+  ]
+}

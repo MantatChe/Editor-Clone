@@ -1,0 +1,8 @@
+{
+  "source": "markdown-io",
+  "generator": "synthetic-markdown-gfm",
+  "created": "2026-06-13",
+  "license": "MIT",
+  "category": "mixed-inline",
+  "notes": "Inline bold round-trip through MarkdownDataProcessor."
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: MIT -->
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>P21 HeadlessEditor Playground</title>
+		<style>
+			:root {
+				font-family: ui-sans-serif, system-ui, sans-serif;
+				color-scheme: light dark;
+			}
+			body {
+				margin: 0;
+				padding: 2rem;
+				max-width: 54rem;
+				margin-inline: auto;
+				line-height: 1.55;
+			}
+			#headless-editable {
+				min-height: 8rem;
+				padding: 1rem;
+				border: 1px solid color-mix(in oklab, CanvasText 30%, transparent);
+				border-radius: 0.75rem;
+				background: color-mix(in oklab, Canvas 94%, CanvasText 6%);
+			}
+			.controls {
+				display: flex;
+				gap: 0.5rem;
+				margin-block: 1rem;
+			}
+			button {
+				font: inherit;
+			}
+			pre {
+				white-space: pre-wrap;
+				background: color-mix(in oklab, CanvasText 10%, transparent);
+				padding: 0.75rem;
+				border-radius: 0.5rem;
+			}
+		</style>
+	</head>
+	<body>
+		<h1>P21 HeadlessEditor</h1>
+		<p id="headless-status">booting</p>
+		<div id="headless-editable" aria-label="Headless article"><p>Headless boot</p></div>
+		<div class="controls" aria-label="Host controls">
+			<button id="set-data" type="button">Set data</button>
+			<button id="toggle-bold" type="button">Toggle bold command</button>
+			<button id="detach" type="button">Detach</button>
+		</div>
+		<pre id="headless-data"></pre>
+		<script type="module" src="./main.ts"></script>
+	</body>
+</html>

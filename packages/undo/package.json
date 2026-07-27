@@ -1,0 +1,46 @@
+{
+  "name": "@editor-clone/undo",
+  "version": "0.0.1",
+  "license": "MIT",
+  "description": "Undo/redo plugin with History integration (P0-S12).",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@editor-clone/utils": "workspace:*",
+    "@editor-clone/core": "workspace:*",
+    "@editor-clone/engine": "workspace:*",
+    "@editor-clone/image": "workspace:*",
+    "@editor-clone/paragraph": "workspace:*",
+    "@editor-clone/ui": "workspace:*"
+  },
+  "devDependencies": {
+    "@editor-clone/basic-styles": "workspace:*"
+  }
+}

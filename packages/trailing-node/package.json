@@ -1,0 +1,48 @@
+{
+  "name": "@editor-clone/trailing-node",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Trailing editable paragraph invariant after terminal block widgets in the clean-room editor.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@editor-clone/utils": "workspace:*",
+    "@editor-clone/core": "workspace:*",
+    "@editor-clone/engine": "workspace:*",
+    "@editor-clone/paragraph": "workspace:*"
+  },
+  "devDependencies": {
+    "@editor-clone/image": "workspace:*",
+    "@editor-clone/media-embed": "workspace:*",
+    "@editor-clone/page-break": "workspace:*",
+    "@editor-clone/table": "workspace:*",
+    "@editor-clone/undo": "workspace:*"
+  }
+}

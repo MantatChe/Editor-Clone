@@ -1,0 +1,18 @@
+{
+  "name": "android-chromium-commit",
+  "description": "android-chromium-commit",
+  "initialModel": [],
+  "events": [
+    {
+      "type": "compositionupdate",
+      "data": "ni"
+    },
+    {
+      "type": "compositionend",
+      "data": "你"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "你"
+  }
+}

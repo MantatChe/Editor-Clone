@@ -1,0 +1,8 @@
+{
+  "source": "markdown-io",
+  "generator": "synthetic-markdown-gfm",
+  "created": "2026-06-13",
+  "license": "MIT",
+  "category": "fenced-code",
+  "notes": "Fenced code block round-trip when CodeBlock plugin is loaded."
+}

@@ -1,0 +1,31 @@
+{
+  "name": "@editor-clone-app/editor-builder",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Interactive editor builder / feature configurator app (P23).",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4391 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@editor-clone/builder-analysis": "workspace:*",
+    "@editor-clone/builder-export": "workspace:*",
+    "@editor-clone/builder-manifest": "workspace:*",
+    "@editor-clone/builder-preview": "workspace:*",
+    "@editor-clone/builder-resolver": "workspace:*",
+    "@editor-clone/builder-ui": "workspace:*"
+  },
+  "devDependencies": {
+    "happy-dom": "^20.10.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.16",
+    "vitest": "^4.1.8"
+  }
+}

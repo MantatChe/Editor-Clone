@@ -1,0 +1,30 @@
+{
+  "$schema": "https://turborepo.org/schema.json",
+  "ui": "stream",
+  "tasks": {
+    "build": {
+      "dependsOn": ["^build"],
+      "inputs": ["src/**", "tsconfig.json", "tsup.config.ts", "package.json", "$TURBO_DEFAULT$"],
+      "outputs": ["dist/**"]
+    },
+    "typecheck": {
+      "dependsOn": ["^build"],
+      "inputs": ["src/**", "tests/**", "tsconfig.json", "package.json"],
+      "outputs": []
+    },
+    "test": {
+      "dependsOn": ["^build"],
+      "inputs": ["src/**", "tests/**", "vitest.config.ts", "package.json", "$TURBO_DEFAULT$"],
+      "outputs": []
+    },
+    "test:fixtures": {
+      "dependsOn": ["^build"],
+      "inputs": ["src/**", "tests/fixtures/**", "vitest.config.ts"],
+      "outputs": []
+    },
+    "lint": {
+      "inputs": ["src/**", "tests/**", "eslint.config.js", "package.json"],
+      "outputs": []
+    }
+  }
+}

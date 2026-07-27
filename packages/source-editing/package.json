@@ -1,0 +1,53 @@
+{
+  "name": "@editor-clone/source-editing",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Plain and enhanced source editing for the clean-room editor (P8-S05/P8-S06).",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./sourceediting": {
+      "types": "./dist/sourceediting.d.ts",
+      "import": "./dist/sourceediting.js",
+      "require": "./dist/sourceediting.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@editor-clone/core": "workspace:*",
+    "@editor-clone/engine": "workspace:*",
+    "@editor-clone/paragraph": "workspace:*",
+    "@editor-clone/ui": "workspace:*",
+    "@editor-clone/utils": "workspace:*",
+    "@codemirror/lang-html": "^6.4.9",
+    "@codemirror/state": "^6.5.2",
+    "@codemirror/view": "^6.38.1"
+  },
+  "devDependencies": {
+    "@editor-clone/classic-editor": "workspace:*"
+  }
+}

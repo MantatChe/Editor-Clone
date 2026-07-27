@@ -1,0 +1,8 @@
+{
+  "source": "markdown-io",
+  "generator": "synthetic-markdown-gfm",
+  "created": "2026-06-13",
+  "license": "MIT",
+  "category": "gfm-table",
+  "notes": "GFM table round-trip when Table plugin is loaded."
+}

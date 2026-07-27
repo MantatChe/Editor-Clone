@@ -1,0 +1,90 @@
+# SPDX-License-Identifier: MIT
+name: Release
+
+# Manual only until @editor-clone/* scope, NPM_TOKEN, and first publish plan are ready.
+# Automatic push-to-main release attempted npm publish without credentials and failed.
+
+on:
+  workflow_dispatch:
+
+concurrency: release
+
+permissions:
+  contents: write
+  pull-requests: write
+  id-token: write
+
+jobs:
+  release:
+    name: Changesets release
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      # Pinned action SHAs: update intentionally via dependency-management PRs.
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+        with:
+          fetch-depth: 0
+      - uses: pnpm/action-setup@f40ffcd9367d9f12939873eb1018b921a783ffaa # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+          cache: pnpm
+          registry-url: https://registry.npmjs.org
+
+      - run: pnpm install --frozen-lockfile
+
+      # All gates must pass before publishing.
+      - run: pnpm ci:licenses
+      - name: Gate 2 — Similarity (fail-closed; compliance runner optional)
+        run: pnpm ci:similarity-check
+        env:
+          ReferenceEditor_CORPUS_PATH: ${{ secrets.ReferenceEditor_CORPUS_PATH }}
+          EDITOR_CLONE_REQUIRE_SIMILARITY: '1'
+      - run: pnpm typecheck
+      - run: pnpm test
+      - run: pnpm test:ime
+      - run: pnpm test:fixtures
+      - run: pnpm test:schema-regression
+      - run: pnpm test:regression
+      - run: pnpm build
+      - run: pnpm ci:api-extractor
+      - run: pnpm exec playwright install chromium --with-deps
+      - run: pnpm test:p22
+        env:
+          EDITOR_CLONE_RELEASE: '1'
+          P_MONKEY_SEQUENCES: 2
+          P_MONKEY_STEPS: 35
+          VIRTUAL_USER_RECORD_REQUIRE_COVERAGE: 0
+          VIRTUAL_USER_RECORD_STEPS: 30
+          P_MONKEY_PROBES: 0
+      - run: pnpm test:browser
+        env:
+          P_ALL_FEATURE_ROUNDS: 1
+          SMOKE_POINTER_ROUNDS: 1
+          TOOLBAR_MATRIX_ROUNDS: 1
+          P7_FEATURE_ROUNDS: 1
+          P8_FEATURE_ROUNDS: 1
+          P9_FEATURE_ROUNDS: 1
+          P10_FEATURE_ROUNDS: 1
+          P11_FEATURE_ROUNDS: 1
+          P12_FEATURE_ROUNDS: 1
+          P13_FEATURE_ROUNDS: 1
+          P14_FEATURE_ROUNDS: 1
+          P15_FEATURE_ROUNDS: 1
+          P16_FEATURE_ROUNDS: 1
+          P17_FEATURE_ROUNDS: 1
+          P18_FEATURE_ROUNDS: 1
+          P19_FEATURE_ROUNDS: 1
+          P20_FEATURE_ROUNDS: 1
+          P21_FEATURE_ROUNDS: 1
+
+      - uses: changesets/action@a45c4d594aa4e2c509dc14a9f2b3b67ba3780d0d # v1 branch pin
+        with:
+          publish: pnpm release
+          version: pnpm version-packages
+          commit: 'chore: release (versioned by changesets)'
+          title: 'chore: release'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+          NPM_CONFIG_PROVENANCE: 'true'

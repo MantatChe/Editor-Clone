@@ -1,0 +1,13 @@
+{
+  "name": "boundary-empty-inherit",
+  "description": "Composition into an empty paragraph (no attributes inherited)",
+  "events": [
+    { "type": "compositionstart" },
+    { "type": "compositionupdate", "data": "n" },
+    { "type": "compositionupdate", "data": "ni" },
+    { "type": "compositionend", "data": "你" }
+  ],
+  "expectedModelJson": {
+    "children": [{ "text": "你" }]
+  }
+}

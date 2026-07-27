@@ -1,0 +1,812 @@
+# SPDX-License-Identifier: MIT
+#
+# Parser-friendly mirror of LICENSE-POLICY.md Section 4.
+# The Markdown table is authoritative for humans; this YAML file is
+# authoritative for tools/scripts/check-licenses.mjs.
+#
+# Every npm package (direct or transitive) that the project resolves must
+# match one of the entries here. New additions require a policy amendment PR
+# (see LICENSE-POLICY.md §9.3).
+#
+# Each entry: { name: "<scope>/<pkg>", license: "<SPDX>", category: <see below> }
+# Categories:
+#   runtime-core        - 4.1
+#   runtime-feature     - 4.2
+#   collaboration       - 4.3
+#   document-io         - 4.4
+#   build-tooling       - 4.5
+#   testing             - 4.6
+#   types               - @types/* (allow all under matching SPDX)
+#   peer                - peer dependency of an allowed package (no own runtime)
+#   transitive          - audited transitive dependency of an allowed direct package
+
+allowed:
+  # --- 4.1 Runtime core (none required at P0-S01; placeholders for upcoming slices) ---
+  - { name: 'lodash-es', license: 'MIT', category: 'runtime-core' }
+  - { name: 'fast-deep-equal', license: 'MIT', category: 'runtime-core' }
+  - { name: '@floating-ui/dom', license: 'MIT', category: 'runtime-core' }
+  - { name: 'vanilla-colorful', license: 'MIT', category: 'runtime-core' }
+
+  # --- 4.5 Build tooling ---
+  - { name: 'typescript', license: 'Apache-2.0', category: 'build-tooling' }
+  - { name: 'tsup', license: 'MIT', category: 'build-tooling' }
+  - { name: 'vite', license: 'MIT', category: 'build-tooling' }
+  - { name: 'turbo', license: 'MIT', category: 'build-tooling' }
+  - { name: '@changesets/cli', license: 'MIT', category: 'build-tooling' }
+  - { name: '@microsoft/api-extractor', license: 'MIT', category: 'build-tooling' }
+  - { name: 'eslint', license: 'MIT', category: 'build-tooling' }
+  - { name: '@typescript-eslint/parser', license: 'MIT', category: 'build-tooling' }
+  - { name: '@typescript-eslint/eslint-plugin', license: 'MIT', category: 'build-tooling' }
+  - { name: 'prettier', license: 'MIT', category: 'build-tooling' }
+  - { name: 'yaml', license: 'ISC', category: 'build-tooling' }
+
+  # --- 4.6 Testing ---
+  - { name: 'vitest', license: 'MIT', category: 'testing' }
+  - { name: '@vitest/coverage-v8', license: 'MIT', category: 'testing' }
+  - { name: 'playwright', license: 'Apache-2.0', category: 'testing' }
+  - { name: '@playwright/test', license: 'Apache-2.0', category: 'testing' }
+  - { name: 'happy-dom', license: 'MIT', category: 'testing' }
+  - { name: 'jscpd', license: 'MIT', category: 'testing' }
+  - { name: 'license-checker-rseidelsohn', license: 'BSD-3-Clause', category: 'testing' }
+  - { name: 'fast-check', license: 'MIT', category: 'testing' } # property-based testing; lands in P0-S04b for OT convergence proofs
+
+  # --- 4.2 Runtime feature (queued for upcoming slices) ---
+  - { name: 'marked', license: 'MIT', category: 'runtime-feature' }
+  - { name: '@codemirror/state', license: 'MIT', category: 'runtime-feature' }
+  - { name: '@codemirror/view', license: 'MIT', category: 'runtime-feature' }
+  - { name: '@codemirror/lang-html', license: 'MIT', category: 'runtime-feature' }
+  - { name: 'dompurify', license: 'Apache-2.0', category: 'runtime-feature' }
+  - { name: 'prismjs', license: 'MIT', category: 'runtime-feature' }
+  - { name: 'katex', license: 'MIT', category: 'runtime-feature' }
+  - { name: 'mermaid', license: 'MIT', category: 'runtime-feature' }
+  - { name: 'mathlive', license: 'MIT', category: 'runtime-feature' }
+  - { name: 'emoji-regex', license: 'MIT', category: 'runtime-feature' }
+  - { name: '@emoji-mart/data', license: 'MIT', category: 'runtime-feature' }
+  - { name: 'react', license: 'MIT', category: 'peer' }
+  - { name: 'react-dom', license: 'MIT', category: 'peer' }
+  - { name: 'vue', license: 'MIT', category: 'peer' }
+  - { name: '@vue/compiler-core', license: 'MIT', category: 'transitive' }
+  - { name: '@vue/compiler-dom', license: 'MIT', category: 'transitive' }
+  - { name: '@vue/compiler-sfc', license: 'MIT', category: 'transitive' }
+  - { name: '@vue/compiler-ssr', license: 'MIT', category: 'transitive' }
+  - { name: '@vue/reactivity', license: 'MIT', category: 'transitive' }
+  - { name: '@vue/runtime-core', license: 'MIT', category: 'transitive' }
+  - { name: '@vue/runtime-dom', license: 'MIT', category: 'transitive' }
+  - { name: '@vue/server-renderer', license: 'MIT', category: 'transitive' }
+  - { name: '@vue/shared', license: 'MIT', category: 'transitive' }
+  - { name: 'csstype', license: 'MIT', category: 'transitive' }
+  - { name: 'scheduler', license: 'MIT', category: 'transitive' }
+
+  # Optional framework-adapter peers (P21-S02 React adapter only; not allowed in core/engine packages).
+  - { name: 'react', license: 'MIT', category: 'peer' }
+  - { name: 'react-dom', license: 'MIT', category: 'peer' }
+  - { name: 'vue', license: 'MIT', category: 'peer' }
+
+  # --- 4.3 Collaboration (queued for P13+) ---
+  - { name: 'reconnecting-websocket', license: 'MIT', category: 'collaboration' }
+  - { name: 'nanoid', license: 'MIT', category: 'collaboration' }
+  - { name: 'fastify', license: 'MIT', category: 'collaboration' }
+  - { name: '@fastify/websocket', license: 'MIT', category: 'collaboration' }
+  - { name: 'pino', license: 'MIT', category: 'collaboration' }
+
+  # Fastify/Pino collaboration server transitives (P13-S07).
+  - { name: '@fastify/ajv-compiler', license: 'MIT', category: 'transitive' }
+  - { name: '@fastify/error', license: 'MIT', category: 'transitive' }
+  - { name: '@fastify/fast-json-stringify-compiler', license: 'MIT', category: 'transitive' }
+  - { name: '@fastify/forwarded', license: 'MIT', category: 'transitive' }
+  - { name: '@fastify/merge-json-schemas', license: 'MIT', category: 'transitive' }
+  - { name: '@fastify/proxy-addr', license: 'MIT', category: 'transitive' }
+  - { name: '@pinojs/redact', license: 'MIT', category: 'transitive' }
+  - { name: 'abstract-logging', license: 'MIT', category: 'transitive' }
+  - { name: 'atomic-sleep', license: 'MIT', category: 'transitive' }
+  - { name: 'avvio', license: 'MIT', category: 'transitive' }
+  - { name: 'cookie', license: 'MIT', category: 'transitive' }
+  - { name: 'dequal', license: 'MIT', category: 'transitive' }
+  - { name: 'fast-decode-uri-component', license: 'MIT', category: 'transitive' }
+  - { name: 'fast-json-stringify', license: 'MIT', category: 'transitive' }
+  - { name: 'fast-querystring', license: 'MIT', category: 'transitive' }
+  - { name: 'fastify-plugin', license: 'MIT', category: 'transitive' }
+  - { name: 'find-my-way', license: 'MIT', category: 'transitive' }
+  - { name: 'inherits', license: 'ISC', category: 'transitive' }
+  - { name: 'ipaddr.js', license: 'MIT', category: 'transitive' }
+  - { name: 'json-schema-ref-resolver', license: 'MIT', category: 'transitive' }
+  - { name: 'light-my-request', license: 'BSD-3-Clause', category: 'transitive' }
+  - { name: 'on-exit-leak-free', license: 'MIT', category: 'transitive' }
+  - { name: 'pino-abstract-transport', license: 'MIT', category: 'transitive' }
+  - { name: 'pino-std-serializers', license: 'MIT', category: 'transitive' }
+  - { name: 'process-warning', license: 'MIT', category: 'transitive' }
+  - { name: 'quick-format-unescaped', license: 'MIT', category: 'transitive' }
+  - { name: 'real-require', license: 'MIT', category: 'transitive' }
+  - { name: 'ret', license: 'MIT', category: 'transitive' }
+  - { name: 'rfdc', license: 'MIT', category: 'transitive' }
+  - { name: 'safe-buffer', license: 'MIT', category: 'transitive' }
+  - { name: 'safe-regex2', license: 'MIT', category: 'transitive' }
+  - { name: 'safe-stable-stringify', license: 'MIT', category: 'transitive' }
+  - { name: 'secure-json-parse', license: 'BSD-3-Clause', category: 'transitive' }
+  - { name: 'set-cookie-parser', license: 'MIT', category: 'transitive' }
+  - { name: 'sonic-boom', license: 'MIT', category: 'transitive' }
+  - { name: 'split2', license: 'ISC', category: 'transitive' }
+  - { name: 'thread-stream', license: 'MIT', category: 'transitive' }
+  - { name: 'toad-cache', license: 'MIT', category: 'transitive' }
+
+  # --- 4.4 Document I/O (queued for P16) ---
+  - { name: 'docx', license: 'MIT', category: 'document-io' }
+  - { name: 'mammoth', license: 'BSD-2-Clause', category: 'document-io' }
+  - { name: 'pdfkit', license: 'MIT', category: 'document-io' }
+  - { name: 'pdf-lib', license: 'MIT', category: 'document-io' }
+
+  # docx Word export transitives (P16-S01).
+  - { name: 'core-util-is', license: 'MIT', category: 'transitive' }
+  - { name: 'immediate', license: 'MIT', category: 'transitive' }
+  - { name: 'lie', license: 'MIT', category: 'transitive' }
+  - { name: 'pako', license: 'MIT AND Zlib', category: 'transitive' }
+
+  # Word import transitives (P16-S03).
+  - { name: 'bluebird', license: 'MIT', category: 'transitive' }
+  - { name: 'duck', license: 'BSD-2-Clause', category: 'transitive' }
+  - { name: 'underscore', license: 'MIT', category: 'transitive' }
+
+  # PDF export transitives (P16-S02).
+  - { name: 'available-typed-arrays', license: 'MIT', category: 'transitive' }
+  - { name: 'call-bind', license: 'MIT', category: 'transitive' }
+  - { name: 'clone', license: 'MIT', category: 'transitive' }
+  - { name: 'define-data-property', license: 'MIT', category: 'transitive' }
+  - { name: 'for-each', license: 'MIT', category: 'transitive' }
+  - { name: 'functions-have-names', license: 'MIT', category: 'transitive' }
+  - { name: 'has-bigints', license: 'MIT', category: 'transitive' }
+  - { name: 'has-property-descriptors', license: 'MIT', category: 'transitive' }
+  - { name: 'is-callable', license: 'MIT', category: 'transitive' }
+  - { name: 'isarray', license: 'MIT', category: 'transitive' }
+  - { name: 'object-inspect', license: 'MIT', category: 'transitive' }
+  - { name: 'object-keys', license: 'MIT', category: 'transitive' }
+  - { name: 'possible-typed-array-names', license: 'MIT', category: 'transitive' }
+  - { name: 'set-function-length', license: 'MIT', category: 'transitive' }
+  - { name: 'tslib', license: '0BSD', category: 'transitive' }
+
+  # --- 4.8 Approved transitive dependency baseline ---
+  # These packages are resolved through the direct dependencies above. Keeping
+  # them explicit makes CI fail when a new transitive package appears without
+  # review, instead of silently accepting it under a broad license-family rule.
+  - { name: '@babel/helper-string-parser', license: 'MIT', category: 'transitive' }
+  - { name: '@babel/helper-validator-identifier', license: 'MIT', category: 'transitive' }
+  - { name: '@babel/parser', license: 'MIT', category: 'transitive' }
+  - { name: '@babel/runtime', license: 'MIT', category: 'transitive' }
+  - { name: '@babel/types', license: 'MIT', category: 'transitive' }
+  - { name: '@bcoe/v8-coverage', license: 'MIT', category: 'transitive' }
+  - { name: '@changesets/apply-release-plan', license: 'MIT', category: 'transitive' }
+  - { name: '@changesets/assemble-release-plan', license: 'MIT', category: 'transitive' }
+  - { name: '@changesets/changelog-git', license: 'MIT', category: 'transitive' }
+  - { name: '@changesets/config', license: 'MIT', category: 'transitive' }
+  - { name: '@changesets/errors', license: 'MIT', category: 'transitive' }
+  - { name: '@changesets/get-dependents-graph', license: 'MIT', category: 'transitive' }
+  - { name: '@changesets/get-release-plan', license: 'MIT', category: 'transitive' }
+  - { name: '@changesets/get-version-range-type', license: 'MIT', category: 'transitive' }
+  - { name: '@changesets/git', license: 'MIT', category: 'transitive' }
+  - { name: '@changesets/logger', license: 'MIT', category: 'transitive' }
+  - { name: '@changesets/parse', license: 'MIT', category: 'transitive' }
+  - { name: '@changesets/pre', license: 'MIT', category: 'transitive' }
+  - { name: '@changesets/read', license: 'MIT', category: 'transitive' }
+  - { name: '@changesets/should-skip-package', license: 'MIT', category: 'transitive' }
+  - { name: '@changesets/types', license: 'MIT', category: 'transitive' }
+  - { name: '@changesets/write', license: 'MIT', category: 'transitive' }
+  - { name: '@colors/colors', license: 'MIT', category: 'transitive' }
+  - { name: '@codemirror/autocomplete', license: 'MIT', category: 'transitive' }
+  - { name: '@codemirror/lang-css', license: 'MIT', category: 'transitive' }
+  - { name: '@codemirror/lang-javascript', license: 'MIT', category: 'transitive' }
+  - { name: '@codemirror/language', license: 'MIT', category: 'transitive' }
+  - { name: '@codemirror/lint', license: 'MIT', category: 'transitive' }
+  - { name: '@lezer/common', license: 'MIT', category: 'transitive' }
+  - { name: '@lezer/css', license: 'MIT', category: 'transitive' }
+  - { name: '@lezer/highlight', license: 'MIT', category: 'transitive' }
+  - { name: '@lezer/javascript', license: 'MIT', category: 'transitive' }
+  - { name: '@lezer/lr', license: 'MIT', category: 'transitive' }
+  - { name: '@marijn/find-cluster-break', license: 'MIT', category: 'transitive' }
+  - { name: '@eslint-community/eslint-utils', license: 'MIT', category: 'transitive' }
+  - { name: '@eslint-community/regexpp', license: 'MIT', category: 'transitive' }
+  - { name: '@eslint/config-array', license: 'Apache-2.0', category: 'transitive' }
+  - { name: '@eslint/config-helpers', license: 'Apache-2.0', category: 'transitive' }
+  - { name: '@eslint/core', license: 'Apache-2.0', category: 'transitive' }
+  - { name: '@eslint/object-schema', license: 'Apache-2.0', category: 'transitive' }
+  - { name: '@eslint/plugin-kit', license: 'Apache-2.0', category: 'transitive' }
+  - { name: '@gar/promise-retry', license: 'MIT', category: 'transitive' }
+  - { name: '@humanfs/core', license: 'Apache-2.0', category: 'transitive' }
+  - { name: '@humanfs/node', license: 'Apache-2.0', category: 'transitive' }
+  - { name: '@humanfs/types', license: 'Apache-2.0', category: 'transitive' }
+  - { name: '@humanwhocodes/module-importer', license: 'Apache-2.0', category: 'transitive' }
+  - { name: '@humanwhocodes/retry', license: 'Apache-2.0', category: 'transitive' }
+  - { name: '@inquirer/external-editor', license: 'MIT', category: 'transitive' }
+  - { name: '@isaacs/fs-minipass', license: 'ISC', category: 'transitive' }
+  - { name: '@isaacs/string-locale-compare', license: 'ISC', category: 'transitive' }
+  - { name: '@jridgewell/gen-mapping', license: 'MIT', category: 'transitive' }
+  - { name: '@jridgewell/resolve-uri', license: 'MIT', category: 'transitive' }
+  - { name: '@jridgewell/sourcemap-codec', license: 'MIT', category: 'transitive' }
+  - { name: '@jridgewell/trace-mapping', license: 'MIT', category: 'transitive' }
+  - { name: '@jscpd/badge-reporter', license: 'MIT', category: 'transitive' }
+  - { name: '@jscpd/core', license: 'MIT', category: 'transitive' }
+  - { name: '@jscpd/finder', license: 'MIT', category: 'transitive' }
+  - { name: '@jscpd/html-reporter', license: 'MIT', category: 'transitive' }
+  - { name: '@jscpd/tokenizer', license: 'MIT', category: 'transitive' }
+  - { name: '@manypkg/find-root', license: 'MIT', category: 'transitive' }
+  - { name: '@manypkg/get-packages', license: 'MIT', category: 'transitive' }
+  - { name: '@microsoft/api-extractor-model', license: 'MIT', category: 'transitive' }
+  - { name: '@microsoft/tsdoc', license: 'MIT', category: 'transitive' }
+  - { name: '@microsoft/tsdoc-config', license: 'MIT', category: 'transitive' }
+  - { name: '@nodelib/fs.scandir', license: 'MIT', category: 'transitive' }
+  - { name: '@nodelib/fs.stat', license: 'MIT', category: 'transitive' }
+  - { name: '@nodelib/fs.walk', license: 'MIT', category: 'transitive' }
+  - { name: '@npmcli/agent', license: 'ISC', category: 'transitive' }
+  - { name: '@npmcli/arborist', license: 'ISC', category: 'transitive' }
+  - { name: '@npmcli/fs', license: 'ISC', category: 'transitive' }
+  - { name: '@npmcli/git', license: 'ISC', category: 'transitive' }
+  - { name: '@npmcli/installed-package-contents', license: 'ISC', category: 'transitive' }
+  - { name: '@npmcli/map-workspaces', license: 'ISC', category: 'transitive' }
+  - { name: '@npmcli/metavuln-calculator', license: 'ISC', category: 'transitive' }
+  - { name: '@npmcli/name-from-folder', license: 'ISC', category: 'transitive' }
+  - { name: '@npmcli/node-gyp', license: 'ISC', category: 'transitive' }
+  - { name: '@npmcli/package-json', license: 'ISC', category: 'transitive' }
+  - { name: '@npmcli/promise-spawn', license: 'ISC', category: 'transitive' }
+  - { name: '@npmcli/query', license: 'ISC', category: 'transitive' }
+  - { name: '@npmcli/redact', license: 'ISC', category: 'transitive' }
+  - { name: '@npmcli/run-script', license: 'ISC', category: 'transitive' }
+  - { name: '@oxc-project/types', license: 'MIT', category: 'transitive' }
+  - { name: '@rolldown/pluginutils', license: 'MIT', category: 'transitive' }
+  - { name: '@rushstack/node-core-library', license: 'MIT', category: 'transitive' }
+  - { name: '@rushstack/problem-matcher', license: 'MIT', category: 'transitive' }
+  - { name: '@rushstack/rig-package', license: 'MIT', category: 'transitive' }
+  - { name: '@rushstack/terminal', license: 'MIT', category: 'transitive' }
+  - { name: '@rushstack/ts-command-line', license: 'MIT', category: 'transitive' }
+  - { name: '@sigstore/bundle', license: 'Apache-2.0', category: 'transitive' }
+  - { name: '@sigstore/core', license: 'Apache-2.0', category: 'transitive' }
+  - { name: '@sigstore/protobuf-specs', license: 'Apache-2.0', category: 'transitive' }
+  - { name: '@sigstore/sign', license: 'Apache-2.0', category: 'transitive' }
+  - { name: '@sigstore/tuf', license: 'Apache-2.0', category: 'transitive' }
+  - { name: '@sigstore/verify', license: 'Apache-2.0', category: 'transitive' }
+  - { name: '@standard-schema/spec', license: 'MIT', category: 'transitive' }
+  - { name: '@tufjs/canonical-json', license: 'MIT', category: 'transitive' }
+  - { name: '@tufjs/models', license: 'MIT', category: 'transitive' }
+  - { name: '@typescript-eslint/project-service', license: 'MIT', category: 'transitive' }
+  - { name: '@typescript-eslint/scope-manager', license: 'MIT', category: 'transitive' }
+  - { name: '@typescript-eslint/tsconfig-utils', license: 'MIT', category: 'transitive' }
+  - { name: '@typescript-eslint/type-utils', license: 'MIT', category: 'transitive' }
+  - { name: '@typescript-eslint/types', license: 'MIT', category: 'transitive' }
+  - { name: '@typescript-eslint/typescript-estree', license: 'MIT', category: 'transitive' }
+  - { name: '@typescript-eslint/utils', license: 'MIT', category: 'transitive' }
+  - { name: '@typescript-eslint/visitor-keys', license: 'MIT', category: 'transitive' }
+  - { name: '@vue/compiler-core', license: 'MIT', category: 'transitive' }
+  - { name: '@vue/compiler-dom', license: 'MIT', category: 'transitive' }
+  - { name: '@vue/compiler-sfc', license: 'MIT', category: 'transitive' }
+  - { name: '@vue/compiler-ssr', license: 'MIT', category: 'transitive' }
+  - { name: '@vue/reactivity', license: 'MIT', category: 'transitive' }
+  - { name: '@vue/runtime-core', license: 'MIT', category: 'transitive' }
+  - { name: '@vue/runtime-dom', license: 'MIT', category: 'transitive' }
+  - { name: '@vue/server-renderer', license: 'MIT', category: 'transitive' }
+  - { name: '@vue/shared', license: 'MIT', category: 'transitive' }
+  - { name: '@vitest/expect', license: 'MIT', category: 'transitive' }
+  - { name: '@vitest/mocker', license: 'MIT', category: 'transitive' }
+  - { name: '@vitest/pretty-format', license: 'MIT', category: 'transitive' }
+  - { name: '@vitest/runner', license: 'MIT', category: 'transitive' }
+  - { name: '@vitest/snapshot', license: 'MIT', category: 'transitive' }
+  - { name: '@vitest/spy', license: 'MIT', category: 'transitive' }
+  - { name: '@vitest/utils', license: 'MIT', category: 'transitive' }
+  - { name: 'abbrev', license: 'ISC', category: 'transitive' }
+  - { name: 'acorn', license: 'MIT', category: 'transitive' }
+  - { name: 'acorn-jsx', license: 'MIT', category: 'transitive' }
+  - { name: 'agent-base', license: 'MIT', category: 'transitive' }
+  - { name: 'ajv', license: 'MIT', category: 'transitive' }
+  - { name: 'ajv-draft-04', license: 'MIT', category: 'transitive' }
+  - { name: 'ajv-formats', license: 'MIT', category: 'transitive' }
+  - { name: 'ansi-colors', license: 'MIT', category: 'transitive' }
+  - { name: 'ansi-regex', license: 'MIT', category: 'transitive' }
+  - { name: 'ansi-styles', license: 'MIT', category: 'transitive' }
+  - { name: 'any-promise', license: 'MIT', category: 'transitive' }
+  - { name: 'argparse', license: 'Python-2.0', category: 'transitive' }
+  - { name: 'array-find-index', license: 'MIT', category: 'transitive' }
+  - { name: 'array-union', license: 'MIT', category: 'transitive' }
+  - { name: 'asap', license: 'MIT', category: 'transitive' }
+  - { name: 'assert-never', license: 'MIT', category: 'transitive' }
+  - { name: 'assertion-error', license: 'MIT', category: 'transitive' }
+  - { name: 'ast-v8-to-istanbul', license: 'MIT', category: 'transitive' }
+  - { name: 'babel-walk', license: 'MIT', category: 'transitive' }
+  - { name: 'badgen', license: 'MIT', category: 'transitive' }
+  - { name: 'balanced-match', license: 'MIT', category: 'transitive' }
+  - { name: 'better-path-resolve', license: 'MIT', category: 'transitive' }
+  - { name: 'bin-links', license: 'ISC', category: 'transitive' }
+  - { name: 'blamer', license: 'MIT', category: 'transitive' }
+  - { name: 'brace-expansion', license: 'MIT', category: 'transitive' }
+  - { name: 'braces', license: 'MIT', category: 'transitive' }
+  - { name: 'buffer-image-size', license: 'MIT', category: 'transitive' }
+  - { name: 'bundle-require', license: 'MIT', category: 'transitive' }
+  - { name: 'bytes', license: 'MIT', category: 'transitive' }
+  - { name: 'cac', license: 'MIT', category: 'transitive' }
+  - { name: 'cacache', license: 'ISC', category: 'transitive' }
+  - { name: 'call-bind-apply-helpers', license: 'MIT', category: 'transitive' }
+  - { name: 'call-bound', license: 'MIT', category: 'transitive' }
+  - { name: 'chai', license: 'MIT', category: 'transitive' }
+  - { name: 'chalk', license: 'MIT', category: 'transitive' }
+  - { name: 'character-parser', license: 'MIT', category: 'transitive' }
+  - { name: 'chardet', license: 'MIT', category: 'transitive' }
+  - { name: 'chokidar', license: 'MIT', category: 'transitive' }
+  - { name: 'chownr', license: 'BlueOak-1.0.0', category: 'transitive' }
+  - { name: 'cli-table3', license: 'MIT', category: 'transitive' }
+  - { name: 'cmd-shim', license: 'ISC', category: 'transitive' }
+  - { name: 'color-convert', license: 'MIT', category: 'transitive' }
+  - { name: 'color-name', license: 'MIT', category: 'transitive' }
+  - { name: 'colors', license: 'MIT', category: 'transitive' }
+  - { name: 'commander', license: 'MIT', category: 'transitive' }
+  - { name: 'common-ancestor-path', license: 'BlueOak-1.0.0', category: 'transitive' }
+  - { name: 'confbox', license: 'MIT', category: 'transitive' }
+  - { name: 'consola', license: 'MIT', category: 'transitive' }
+  - { name: 'constantinople', license: 'MIT', category: 'transitive' }
+  - { name: 'convert-source-map', license: 'MIT', category: 'transitive' }
+  - { name: 'cross-spawn', license: 'MIT', category: 'transitive' }
+  - { name: 'csstype', license: 'MIT', category: 'transitive' }
+  - { name: 'crelt', license: 'MIT', category: 'transitive' }
+  - { name: 'cssesc', license: 'MIT', category: 'transitive' }
+  - { name: 'debug', license: 'MIT', category: 'transitive' }
+  - { name: 'deep-is', license: 'MIT', category: 'transitive' }
+  - { name: 'detect-indent', license: 'MIT', category: 'transitive' }
+  - { name: 'detect-libc', license: 'Apache-2.0', category: 'transitive' }
+  - { name: 'diff', license: 'BSD-3-Clause', category: 'transitive' }
+  - { name: 'dir-glob', license: 'MIT', category: 'transitive' }
+  - { name: 'doctypes', license: 'MIT', category: 'transitive' }
+  - { name: 'dunder-proto', license: 'MIT', category: 'transitive' }
+  - { name: 'end-of-stream', license: 'MIT', category: 'transitive' }
+  - { name: 'enquirer', license: 'MIT', category: 'transitive' }
+  - { name: 'entities', license: 'BSD-2-Clause', category: 'transitive' }
+  - { name: 'env-paths', license: 'MIT', category: 'transitive' }
+  - { name: 'es-define-property', license: 'MIT', category: 'transitive' }
+  - { name: 'es-errors', license: 'MIT', category: 'transitive' }
+  - { name: 'es-module-lexer', license: 'MIT', category: 'transitive' }
+  - { name: 'es-object-atoms', license: 'MIT', category: 'transitive' }
+  - { name: 'esbuild', license: 'MIT', category: 'transitive' }
+  - { name: 'escape-string-regexp', license: 'MIT', category: 'transitive' }
+  - { name: 'eslint-scope', license: 'BSD-2-Clause', category: 'transitive' }
+  - { name: 'eslint-visitor-keys', license: 'Apache-2.0', category: 'transitive' }
+  - { name: 'espree', license: 'BSD-2-Clause', category: 'transitive' }
+  - { name: 'esprima', license: 'BSD-2-Clause', category: 'transitive' }
+  - { name: 'esquery', license: 'BSD-3-Clause', category: 'transitive' }
+  - { name: 'esrecurse', license: 'BSD-2-Clause', category: 'transitive' }
+  - { name: 'estraverse', license: 'BSD-2-Clause', category: 'transitive' }
+  - { name: 'estree-walker', license: 'MIT', category: 'transitive' }
+  - { name: 'esutils', license: 'BSD-2-Clause', category: 'transitive' }
+  - { name: 'eventemitter3', license: 'MIT', category: 'transitive' }
+  - { name: 'execa', license: 'MIT', category: 'transitive' }
+  - { name: 'expect-type', license: 'Apache-2.0', category: 'transitive' }
+  - { name: 'exponential-backoff', license: 'Apache-2.0', category: 'transitive' }
+  - { name: 'extendable-error', license: 'MIT', category: 'transitive' }
+  - { name: 'fast-glob', license: 'MIT', category: 'transitive' }
+  - { name: 'fast-json-stable-stringify', license: 'MIT', category: 'transitive' }
+  - { name: 'fast-levenshtein', license: 'MIT', category: 'transitive' }
+  - { name: 'fast-uri', license: 'BSD-3-Clause', category: 'transitive' }
+  - { name: 'fastq', license: 'ISC', category: 'transitive' }
+  - { name: 'fdir', license: 'MIT', category: 'transitive' }
+  - { name: 'file-entry-cache', license: 'MIT', category: 'transitive' }
+  - { name: 'fill-range', license: 'MIT', category: 'transitive' }
+  - { name: 'find-up', license: 'MIT', category: 'transitive' }
+  - { name: 'fix-dts-default-cjs-exports', license: 'MIT', category: 'transitive' }
+  - { name: 'flat-cache', license: 'MIT', category: 'transitive' }
+  - { name: 'flatted', license: 'ISC', category: 'transitive' }
+  - { name: 'fs-extra', license: 'MIT', category: 'transitive' }
+  - { name: 'fs-minipass', license: 'ISC', category: 'transitive' }
+  - { name: 'function-bind', license: 'MIT', category: 'transitive' }
+  - { name: 'get-intrinsic', license: 'MIT', category: 'transitive' }
+  - { name: 'get-proto', license: 'MIT', category: 'transitive' }
+  - { name: 'get-stream', license: 'MIT', category: 'transitive' }
+  - { name: 'glob', license: 'BlueOak-1.0.0', category: 'transitive' }
+  - { name: 'glob-parent', license: 'ISC', category: 'transitive' }
+  - { name: 'globby', license: 'MIT', category: 'transitive' }
+  - { name: 'gopd', license: 'MIT', category: 'transitive' }
+  - { name: 'graceful-fs', license: 'ISC', category: 'transitive' }
+  - { name: 'has-flag', license: 'MIT', category: 'transitive' }
+  - { name: 'has-symbols', license: 'MIT', category: 'transitive' }
+  - { name: 'has-tostringtag', license: 'MIT', category: 'transitive' }
+  - { name: 'hasown', license: 'MIT', category: 'transitive' }
+  - { name: 'hosted-git-info', license: 'ISC', category: 'transitive' }
+  - { name: 'html-escaper', license: 'MIT', category: 'transitive' }
+  - { name: 'http-cache-semantics', license: 'BSD-2-Clause', category: 'transitive' }
+  - { name: 'http-proxy-agent', license: 'MIT', category: 'transitive' }
+  - { name: 'https-proxy-agent', license: 'MIT', category: 'transitive' }
+  - { name: 'human-id', license: 'MIT', category: 'transitive' }
+  - { name: 'human-signals', license: 'Apache-2.0', category: 'transitive' }
+  - { name: 'iconv-lite', license: 'MIT', category: 'transitive' }
+  - { name: 'ignore', license: 'MIT', category: 'transitive' }
+  - { name: 'ignore-walk', license: 'ISC', category: 'transitive' }
+  - { name: 'import-lazy', license: 'MIT', category: 'transitive' }
+  - { name: 'imurmurhash', license: 'MIT', category: 'transitive' }
+  - { name: 'ini', license: 'ISC', category: 'transitive' }
+  - { name: 'ip-address', license: 'MIT', category: 'transitive' }
+  - { name: 'is-core-module', license: 'MIT', category: 'transitive' }
+  - { name: 'is-expression', license: 'MIT', category: 'transitive' }
+  - { name: 'is-extglob', license: 'MIT', category: 'transitive' }
+  - { name: 'is-fullwidth-code-point', license: 'MIT', category: 'transitive' }
+  - { name: 'is-glob', license: 'MIT', category: 'transitive' }
+  - { name: 'is-number', license: 'MIT', category: 'transitive' }
+  - { name: 'is-promise', license: 'MIT', category: 'transitive' }
+  - { name: 'is-regex', license: 'MIT', category: 'transitive' }
+  - { name: 'is-stream', license: 'MIT', category: 'transitive' }
+  - { name: 'is-subdir', license: 'MIT', category: 'transitive' }
+  - { name: 'is-windows', license: 'MIT', category: 'transitive' }
+  - { name: 'isexe', license: 'BlueOak-1.0.0', category: 'transitive' }
+  - { name: 'istanbul-lib-coverage', license: 'BSD-3-Clause', category: 'transitive' }
+  - { name: 'istanbul-lib-report', license: 'BSD-3-Clause', category: 'transitive' }
+  - { name: 'istanbul-reports', license: 'BSD-3-Clause', category: 'transitive' }
+  - { name: 'jju', license: 'MIT', category: 'transitive' }
+  - { name: 'joycon', license: 'MIT', category: 'transitive' }
+  - { name: 'js-stringify', license: 'MIT', category: 'transitive' }
+  - { name: 'js-tokens', license: 'MIT', category: 'transitive' }
+  - { name: 'js-yaml', license: 'MIT', category: 'transitive' }
+  - { name: 'jscpd-sarif-reporter', license: 'MIT', category: 'transitive' }
+  - { name: 'json-buffer', license: 'MIT', category: 'transitive' }
+  - { name: 'json-parse-even-better-errors', license: 'MIT', category: 'transitive' }
+  - { name: 'json-schema-traverse', license: 'MIT', category: 'transitive' }
+  - { name: 'json-stable-stringify-without-jsonify', license: 'MIT', category: 'transitive' }
+  - { name: 'json-stringify-nice', license: 'ISC', category: 'transitive' }
+  - { name: 'jsonfile', license: 'MIT', category: 'transitive' }
+  - { name: 'jsonparse', license: 'MIT', category: 'transitive' }
+  - { name: 'jstransformer', license: 'MIT', category: 'transitive' }
+  - { name: 'just-diff', license: 'MIT', category: 'transitive' }
+  - { name: 'just-diff-apply', license: 'MIT', category: 'transitive' }
+  - { name: 'keyv', license: 'MIT', category: 'transitive' }
+  - { name: 'levn', license: 'MIT', category: 'transitive' }
+  - { name: 'lilconfig', license: 'MIT', category: 'transitive' }
+  - { name: 'lines-and-columns', license: 'MIT', category: 'transitive' }
+  - { name: 'load-tsconfig', license: 'MIT', category: 'transitive' }
+  - { name: 'locate-path', license: 'MIT', category: 'transitive' }
+  - { name: 'lodash.clonedeep', license: 'MIT', category: 'transitive' }
+  - { name: 'lodash.startcase', license: 'MIT', category: 'transitive' }
+  - { name: 'lru-cache', license: 'BlueOak-1.0.0', category: 'transitive' }
+  - { name: 'magic-string', license: 'MIT', category: 'transitive' }
+  - { name: 'magicast', license: 'MIT', category: 'transitive' }
+  - { name: 'make-dir', license: 'MIT', category: 'transitive' }
+  - { name: 'make-fetch-happen', license: 'ISC', category: 'transitive' }
+  - { name: 'markdown-table', license: 'MIT', category: 'transitive' }
+  - { name: 'math-intrinsics', license: 'MIT', category: 'transitive' }
+  - { name: 'merge-stream', license: 'MIT', category: 'transitive' }
+  - { name: 'merge2', license: 'MIT', category: 'transitive' }
+  - { name: 'micromatch', license: 'MIT', category: 'transitive' }
+  - { name: 'mimic-fn', license: 'MIT', category: 'transitive' }
+  - { name: 'minimatch', license: 'BlueOak-1.0.0', category: 'transitive' }
+  - { name: 'minipass', license: 'BlueOak-1.0.0', category: 'transitive' }
+  - { name: 'minipass-collect', license: 'ISC', category: 'transitive' }
+  - { name: 'minipass-fetch', license: 'MIT', category: 'transitive' }
+  - { name: 'minipass-flush', license: 'BlueOak-1.0.0', category: 'transitive' }
+  - { name: 'minipass-pipeline', license: 'ISC', category: 'transitive' }
+  - { name: 'minipass-sized', license: 'ISC', category: 'transitive' }
+  - { name: 'minizlib', license: 'MIT', category: 'transitive' }
+  - { name: 'mkdirp', license: 'MIT', category: 'transitive' }
+  - { name: 'mlly', license: 'MIT', category: 'transitive' }
+  - { name: 'mri', license: 'MIT', category: 'transitive' }
+  - { name: 'ms', license: 'MIT', category: 'transitive' }
+  - { name: 'mz', license: 'MIT', category: 'transitive' }
+  - { name: 'natural-compare', license: 'MIT', category: 'transitive' }
+  - { name: 'negotiator', license: 'MIT', category: 'transitive' }
+  - { name: 'node-gyp', license: 'MIT', category: 'transitive' }
+  - { name: 'node-sarif-builder', license: 'MIT', category: 'transitive' }
+  - { name: 'nopt', license: 'ISC', category: 'transitive' }
+  - { name: 'npm-bundled', license: 'ISC', category: 'transitive' }
+  - { name: 'npm-install-checks', license: 'BSD-2-Clause', category: 'transitive' }
+  - { name: 'npm-normalize-package-bin', license: 'ISC', category: 'transitive' }
+  - { name: 'npm-package-arg', license: 'ISC', category: 'transitive' }
+  - { name: 'npm-packlist', license: 'ISC', category: 'transitive' }
+  - { name: 'npm-pick-manifest', license: 'ISC', category: 'transitive' }
+  - { name: 'npm-registry-fetch', license: 'ISC', category: 'transitive' }
+  - { name: 'npm-run-path', license: 'MIT', category: 'transitive' }
+  - { name: 'object-assign', license: 'MIT', category: 'transitive' }
+  - { name: 'obug', license: 'MIT', category: 'transitive' }
+  - { name: 'once', license: 'ISC', category: 'transitive' }
+  - { name: 'onetime', license: 'MIT', category: 'transitive' }
+  - { name: 'optionator', license: 'MIT', category: 'transitive' }
+  - { name: 'outdent', license: 'MIT', category: 'transitive' }
+  - { name: 'p-filter', license: 'MIT', category: 'transitive' }
+  - { name: 'p-limit', license: 'MIT', category: 'transitive' }
+  - { name: 'p-locate', license: 'MIT', category: 'transitive' }
+  - { name: 'p-map', license: 'MIT', category: 'transitive' }
+  - { name: 'p-try', license: 'MIT', category: 'transitive' }
+  - { name: 'package-manager-detector', license: 'MIT', category: 'transitive' }
+  - { name: 'pacote', license: 'ISC', category: 'transitive' }
+  - { name: 'parse-conflict-json', license: 'ISC', category: 'transitive' }
+  - { name: 'path-exists', license: 'MIT', category: 'transitive' }
+  - { name: 'path-key', license: 'MIT', category: 'transitive' }
+  - { name: 'path-parse', license: 'MIT', category: 'transitive' }
+  - { name: 'path-scurry', license: 'BlueOak-1.0.0', category: 'transitive' }
+  - { name: 'path-type', license: 'MIT', category: 'transitive' }
+  - { name: 'pathe', license: 'MIT', category: 'transitive' }
+  - { name: 'picocolors', license: 'ISC', category: 'transitive' }
+  - { name: 'picomatch', license: 'MIT', category: 'transitive' }
+  - { name: 'pify', license: 'MIT', category: 'transitive' }
+  - { name: 'pirates', license: 'MIT', category: 'transitive' }
+  - { name: 'pkg-types', license: 'MIT', category: 'transitive' }
+  - { name: 'playwright-core', license: 'Apache-2.0', category: 'transitive' }
+  - { name: 'postcss', license: 'MIT', category: 'transitive' }
+  - { name: 'postcss-load-config', license: 'MIT', category: 'transitive' }
+  - { name: 'postcss-selector-parser', license: 'MIT', category: 'transitive' }
+  - { name: 'prelude-ls', license: 'MIT', category: 'transitive' }
+  - { name: 'proc-log', license: 'ISC', category: 'transitive' }
+  - { name: 'proggy', license: 'ISC', category: 'transitive' }
+  - { name: 'promise', license: 'MIT', category: 'transitive' }
+  - { name: 'promise-all-reject-late', license: 'ISC', category: 'transitive' }
+  - { name: 'promise-call-limit', license: 'ISC', category: 'transitive' }
+  - { name: 'pug', license: 'MIT', category: 'transitive' }
+  - { name: 'pug-attrs', license: 'MIT', category: 'transitive' }
+  - { name: 'pug-code-gen', license: 'MIT', category: 'transitive' }
+  - { name: 'pug-error', license: 'MIT', category: 'transitive' }
+  - { name: 'pug-filters', license: 'MIT', category: 'transitive' }
+  - { name: 'pug-lexer', license: 'MIT', category: 'transitive' }
+  - { name: 'pug-linker', license: 'MIT', category: 'transitive' }
+  - { name: 'pug-load', license: 'MIT', category: 'transitive' }
+  - { name: 'pug-parser', license: 'MIT', category: 'transitive' }
+  - { name: 'pug-runtime', license: 'MIT', category: 'transitive' }
+  - { name: 'pug-strip-comments', license: 'MIT', category: 'transitive' }
+  - { name: 'pug-walk', license: 'MIT', category: 'transitive' }
+  - { name: 'pump', license: 'MIT', category: 'transitive' }
+  - { name: 'punycode', license: 'MIT', category: 'transitive' }
+  - { name: 'pure-rand', license: 'MIT', category: 'transitive' }
+  - { name: 'quansync', license: 'MIT', category: 'transitive' }
+  - { name: 'queue-microtask', license: 'MIT', category: 'transitive' }
+  - { name: 'read-cmd-shim', license: 'ISC', category: 'transitive' }
+  - { name: 'read-yaml-file', license: 'MIT', category: 'transitive' }
+  - { name: 'readdirp', license: 'MIT', category: 'transitive' }
+  - { name: 'repeat-string', license: 'MIT', category: 'transitive' }
+  - { name: 'require-from-string', license: 'MIT', category: 'transitive' }
+  - { name: 'resolve', license: 'MIT', category: 'transitive' }
+  - { name: 'resolve-from', license: 'MIT', category: 'transitive' }
+  - { name: 'reusify', license: 'MIT', category: 'transitive' }
+  - { name: 'rolldown', license: 'MIT', category: 'transitive' }
+  - { name: 'rollup', license: 'MIT', category: 'transitive' }
+  - { name: 'run-parallel', license: 'MIT', category: 'transitive' }
+  - { name: 'safer-buffer', license: 'MIT', category: 'transitive' }
+  - { name: 'scheduler', license: 'MIT', category: 'transitive' }
+  - { name: 'semver', license: 'ISC', category: 'transitive' }
+  - { name: 'shebang-command', license: 'MIT', category: 'transitive' }
+  - { name: 'shebang-regex', license: 'MIT', category: 'transitive' }
+  - { name: 'siginfo', license: 'ISC', category: 'transitive' }
+  - { name: 'signal-exit', license: 'ISC', category: 'transitive' }
+  - { name: 'sigstore', license: 'Apache-2.0', category: 'transitive' }
+  - { name: 'slash', license: 'MIT', category: 'transitive' }
+  - { name: 'smart-buffer', license: 'MIT', category: 'transitive' }
+  - { name: 'socks', license: 'MIT', category: 'transitive' }
+  - { name: 'socks-proxy-agent', license: 'MIT', category: 'transitive' }
+  - { name: 'source-map', license: 'BSD-3-Clause', category: 'transitive' }
+  - { name: 'source-map-js', license: 'BSD-3-Clause', category: 'transitive' }
+  - { name: 'spark-md5', license: '(WTFPL OR MIT)', category: 'transitive' }
+  - { name: 'spdx-compare', license: 'MIT', category: 'transitive' }
+  - { name: 'spdx-correct', license: 'Apache-2.0', category: 'transitive' }
+  - { name: 'spdx-exceptions', license: 'CC-BY-3.0', category: 'transitive' }
+  - { name: 'spdx-expression-parse', license: 'MIT', category: 'transitive' }
+  - { name: 'spdx-license-ids', license: 'CC0-1.0', category: 'transitive' }
+  - { name: 'spdx-ranges', license: '(MIT AND CC-BY-3.0)', category: 'transitive' }
+  - { name: 'spdx-satisfies', license: 'MIT', category: 'transitive' }
+  - { name: 'sprintf-js', license: 'BSD-3-Clause', category: 'transitive' }
+  - { name: 'ssri', license: 'ISC', category: 'transitive' }
+  - { name: 'stackback', license: 'MIT', category: 'transitive' }
+  - { name: 'std-env', license: 'MIT', category: 'transitive' }
+  - { name: 'string-argv', license: 'MIT', category: 'transitive' }
+  - { name: 'string-width', license: 'MIT', category: 'transitive' }
+  - { name: 'style-mod', license: 'MIT', category: 'transitive' }
+  - { name: 'strip-ansi', license: 'MIT', category: 'transitive' }
+  - { name: 'strip-bom', license: 'MIT', category: 'transitive' }
+  - { name: 'strip-final-newline', license: 'MIT', category: 'transitive' }
+  - { name: 'sucrase', license: 'MIT', category: 'transitive' }
+  - { name: 'supports-color', license: 'MIT', category: 'transitive' }
+  - { name: 'supports-preserve-symlinks-flag', license: 'MIT', category: 'transitive' }
+  - { name: 'tar', license: 'BlueOak-1.0.0', category: 'transitive' }
+  - { name: 'term-size', license: 'MIT', category: 'transitive' }
+  - { name: 'thenify', license: 'MIT', category: 'transitive' }
+  - { name: 'thenify-all', license: 'MIT', category: 'transitive' }
+  - { name: 'tinybench', license: 'MIT', category: 'transitive' }
+  - { name: 'tinyexec', license: 'MIT', category: 'transitive' }
+  - { name: 'tinyglobby', license: 'MIT', category: 'transitive' }
+  - { name: 'tinyrainbow', license: 'MIT', category: 'transitive' }
+  - { name: 'to-regex-range', license: 'MIT', category: 'transitive' }
+  - { name: 'token-stream', license: 'MIT', category: 'transitive' }
+  - { name: 'tree-kill', license: 'MIT', category: 'transitive' }
+  - { name: 'treeify', license: 'MIT', category: 'transitive' }
+  - { name: 'treeverse', license: 'ISC', category: 'transitive' }
+  - { name: 'ts-api-utils', license: 'MIT', category: 'transitive' }
+  - { name: 'ts-interface-checker', license: 'Apache-2.0', category: 'transitive' }
+  - { name: 'tuf-js', license: 'MIT', category: 'transitive' }
+  - { name: 'type-check', license: 'MIT', category: 'transitive' }
+  - { name: 'ufo', license: 'MIT', category: 'transitive' }
+  - { name: 'undici', license: 'MIT', category: 'transitive' }
+  - { name: 'undici-types', license: 'MIT', category: 'transitive' }
+  - { name: 'universalify', license: 'MIT', category: 'transitive' }
+  - { name: 'uri-js', license: 'BSD-2-Clause', category: 'transitive' }
+  - { name: 'util-deprecate', license: 'MIT', category: 'transitive' }
+  - { name: 'validate-npm-package-name', license: 'ISC', category: 'transitive' }
+  - { name: 'void-elements', license: 'MIT', category: 'transitive' }
+  - { name: 'w3c-keyname', license: 'MIT', category: 'transitive' }
+  - { name: 'walk-up-path', license: 'ISC', category: 'transitive' }
+  - { name: 'whatwg-mimetype', license: 'MIT', category: 'transitive' }
+  - { name: 'which', license: 'ISC', category: 'transitive' }
+  - { name: 'why-is-node-running', license: 'MIT', category: 'transitive' }
+  - { name: 'with', license: 'MIT', category: 'transitive' }
+  - { name: 'word-wrap', license: 'MIT', category: 'transitive' }
+  - { name: 'wrappy', license: 'ISC', category: 'transitive' }
+  - { name: 'write-file-atomic', license: 'ISC', category: 'transitive' }
+  - { name: 'ws', license: 'MIT', category: 'transitive' }
+  - { name: 'yallist', license: 'BlueOak-1.0.0', category: 'transitive' }
+  - { name: 'yocto-queue', license: 'MIT', category: 'transitive' }
+
+# License families that NEVER appear in this project (CI hard-fails on any of these).
+banned_license_substrings:
+  - 'GPL'
+  - 'AGPL'
+  - 'LGPL'
+  - 'SSPL'
+  - 'BUSL'
+  - 'MPL'
+  - 'EUPL'
+  - 'CC-BY-SA'
+  - 'CC-BY-NC'
+  - 'UNLICENSED'
+  - 'Commons-Clause'
+  - 'Elastic-2.0'
+
+# Specific package names that are *forbidden by name*, regardless of license.
+# These are the "anti-additions" from LICENSE-POLICY.md §4.7 plus §5.
+banned_packages:
+  # reference rich-text editor anything
+  - 'reference-editor'
+  - '@reference-editor/*'
+  # Other rich-text editor cores (architectural exclusions)
+  - 'prosemirror-*'
+  - '@prosemirror/*'
+  - 'slate'
+  - 'slate-*'
+  - '@slate-yjs/*'
+  - 'lexical'
+  - '@lexical/*'
+  - '@tiptap/*'
+  - 'tiptap'
+  - 'quill'
+  - 'quill-*'
+  - 'trix'
+  - 'draft-js'
+  # CRDT / OT libraries (we build our own)
+  - 'yjs'
+  - 'y-protocols'
+  - 'y-websocket'
+  - 'y-indexeddb'
+  - 'sharedb'
+  - 'sharedb-*'
+  # Copyleft a11y
+  - 'axe-core'
+  - '@axe-core/*'
+  # Copyleft document converters
+  - 'pandoc'
+  - 'node-pandoc'
+  - 'libreoffice-headless'
+  - 'wkhtmltopdf'
+  - 'phantomjs'
+  - 'phantomjs-prebuilt'
+  # Other commercial editors
+  - 'tinymce'
+  - 'froala-editor'
+
+# License families that families that are allowed when SPDX matches *exactly* one of these.
+# Used by check-licenses.mjs for the --onlyAllow whitelist.
+allowed_license_families:
+  - 'MIT'
+  - 'ISC'
+  - 'BSD-2-Clause'
+  - 'BSD-3-Clause'
+  - 'Apache-2.0'
+  - '0BSD'
+  - 'CC0-1.0'
+  - 'CC-BY-3.0' # Permissive attribution-only; distinct from CC-BY-SA (share-alike, banned)
+  - 'CC-BY-4.0' # Same — permissive, attribution required only
+  - 'Unlicense'
+  - 'Python-2.0'
+  - 'BlueOak-1.0.0'
+  - 'BSD'
+  - 'BSD*'
+  - 'MIT*'
+  - 'Zlib'
+
+# Per-package overrides for legitimately-OK transitive deps whose license string
+# trips a banned-family substring or comes back as a non-SPDX format. Each entry
+# requires a documented justification reviewed during the policy amendment that
+# added it.
+per_package_overrides:
+  # MPL-2.0 transitive build deps: MPL is "file-level copyleft" — its terms
+  # apply only to MODIFIED MPL files. We use these as unmodified build deps,
+  # so the copyleft never reaches our code. The blanket MPL ban in
+  # banned_license_substrings is intentional for runtime deps we might end up
+  # patching; an explicit per-package allow for unmodified transitive build
+  # tools is the policy-correct way.
+  - name: 'lightningcss'
+    license: 'MPL-2.0'
+    justification: 'Transitive build dep via Vite 8 (CSS pipeline). We never modify lightningcss source. MPL file-level copyleft does not propagate.'
+    reviewed_in_pr: 'P0-S01'
+  - name: 'lightningcss-darwin-arm64'
+    license: 'MPL-2.0'
+    justification: 'Native arm64 binding of lightningcss (same justification as above).'
+    reviewed_in_pr: 'P0-S01'
+  - name: 'lightningcss-darwin-x64'
+    license: 'MPL-2.0'
+    justification: 'Native x64 binding of lightningcss.'
+    reviewed_in_pr: 'P0-S01'
+  - name: 'lightningcss-linux-x64-gnu'
+    license: 'MPL-2.0'
+    justification: 'Native Linux x64 binding.'
+    reviewed_in_pr: 'P0-S01'
+  - name: 'lightningcss-linux-arm64-gnu'
+    license: 'MPL-2.0'
+    justification: 'Native Linux arm64 binding.'
+    reviewed_in_pr: 'P0-S01'
+  - name: 'lightningcss-linux-x64-musl'
+    license: 'MPL-2.0'
+    justification: 'Native Linux musl binding.'
+    reviewed_in_pr: 'P0-S01'
+  - name: 'lightningcss-linux-arm64-musl'
+    license: 'MPL-2.0'
+    justification: 'Native Linux arm64 musl binding.'
+    reviewed_in_pr: 'P0-S01'
+  - name: 'lightningcss-linux-arm-gnueabihf'
+    license: 'MPL-2.0'
+    justification: 'Native Linux armv7 binding.'
+    reviewed_in_pr: 'P0-S01'
+  - name: 'lightningcss-win32-x64-msvc'
+    license: 'MPL-2.0'
+    justification: 'Native Windows x64 binding.'
+    reviewed_in_pr: 'P0-S01'
+  - name: 'lightningcss-win32-arm64-msvc'
+    license: 'MPL-2.0'
+    justification: 'Native Windows arm64 binding.'
+    reviewed_in_pr: 'P0-S01'
+  - name: 'lightningcss-freebsd-x64'
+    license: 'MPL-2.0'
+    justification: 'Native FreeBSD x64 binding.'
+    reviewed_in_pr: 'P0-S01'
+
+  # Custom-license-text packages whose actual LICENSE text reads as MIT verbatim
+  # but whose package.json omits the `license` field, causing license-checker to
+  # emit "Custom: LICENSE".
+  - name: 'spawndamnit'
+    license: 'MIT'
+    justification: 'Verified LICENSE file contains canonical MIT text. Used by @changesets/cli.'
+    reviewed_in_pr: 'P0-S01'
+
+# --- Similarity scanner config (LICENSE-POLICY.md §6.2) ---
+
+# SHA-pinned ReferenceEditor reference corpus (compliance-machine only; never commit the tree).
+# Re-pin via policy amendment PR; update commit_sha after `git rev-parse HEAD`.
+similarity_corpus:
+  repository_url: https://github.com/reference-editor/reference-editor.git
+  pin_label: reference-editor@v44.3.0
+  commit_sha: '93a9313ffca45e2083482d1875d194f140074aeb'
+
+# Tier A: general code; 15% threshold; default scope.
+similarity_tier_a_threshold_percent: 15
+
+# Tier B: core algorithm files where independent design is genuinely expected; 8% threshold (strict).
+# Used by tools/scripts/similarity-check.mjs to scope its Tier B pass.
+similarity_tier_b_threshold_percent: 8
+similarity_tier_b_patterns:
+  - 'packages/engine/src/model/operation/transform.ts'
+  - 'packages/engine/src/model/operation/transformhelpers.ts'
+  - 'packages/engine/src/model/operation/transform_*.ts'
+  - 'packages/engine/src/model/differ.ts'
+  - 'packages/engine/src/model/schema.ts'
+  - 'packages/engine/src/conversion/upcastdispatcher.ts'
+  - 'packages/engine/src/conversion/downcastdispatcher.ts'
+  - 'packages/engine/src/conversion/conversionhelpers.ts'
+  - 'packages/engine/src/dataprocessor/htmldataprocessor.ts'
+  - 'packages/engine/src/view/domconverter.ts'
+  - 'packages/engine/src/view/renderer.ts'
+  - 'packages/paste-from-office/src/normalizers/*.ts'
+  - 'packages/markdown-gfm/src/markdowndataprocessor.ts'
+
+# Files / patterns excluded entirely from similarity scanning.
+similarity_excluded_patterns:
+  - '**/*.d.ts'
+  - '**/*.types.ts'
+  - '**/etc/**'
+  - '**/tests/**'
+  - '**/__fixtures__/**'
+  - '**/__snapshots__/**'
+  - 'tools/**'
+  - 'apps/**'
+  - 'servers/**/test/**'
+  - 'packages/*/src/index.ts' # barrel files; only export *  re-exports
+  - 'packages/*/src/_internal/util-wrappers/**'

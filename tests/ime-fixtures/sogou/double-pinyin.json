@@ -1,0 +1,13 @@
+{
+  "name": "sogou-double-pinyin",
+  "description": "Sogou-style double pinyin: 'wo' → 我",
+  "events": [
+    { "type": "compositionstart" },
+    { "type": "compositionupdate", "data": "w" },
+    { "type": "compositionupdate", "data": "wo" },
+    { "type": "compositionend", "data": "我" }
+  ],
+  "expectedModelJson": {
+    "text": "我"
+  }
+}

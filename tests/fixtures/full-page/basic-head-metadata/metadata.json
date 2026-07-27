@@ -1,0 +1,8 @@
+{
+  "source": "full-page-html",
+  "generator": "synthetic-html",
+  "created": "2026-06-13",
+  "license": "MIT",
+  "category": "basic-head-metadata",
+  "notes": "Head link/meta/title round-trip while body uses normal model pipeline."
+}

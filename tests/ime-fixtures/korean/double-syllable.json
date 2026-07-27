@@ -1,0 +1,17 @@
+{
+  "name": "korean-double-syllable",
+  "description": "korean-double-syllable",
+  "initialModel": [],
+  "events": [
+    {
+      "type": "compositionstart"
+    },
+    {
+      "type": "compositionend",
+      "data": "한글"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "한글"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "pinyin-simple",
+  "description": "Single character Pinyin: 'ni' → 你",
+  "events": [
+    { "type": "compositionstart" },
+    { "type": "compositionupdate", "data": "n" },
+    { "type": "compositionupdate", "data": "ni" },
+    { "type": "compositionend", "data": "你" }
+  ],
+  "expectedModelJson": {
+    "text": "你"
+  }
+}

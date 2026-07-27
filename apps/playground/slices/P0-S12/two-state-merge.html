@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>P0-S12 — Two-State OT Merge Demo</title>
+		<style>
+			body {
+				font-family: system-ui, sans-serif;
+				margin: 2rem;
+			}
+			.grid {
+				display: grid;
+				grid-template-columns: 1fr 1fr;
+				gap: 1rem;
+			}
+			.panel {
+				border: 1px solid #ccc;
+				padding: 1rem;
+				border-radius: 4px;
+			}
+			#merge-status {
+				margin-top: 1rem;
+				font-weight: 600;
+			}
+		</style>
+	</head>
+	<body>
+		<h1>Two EditorState OT Merge</h1>
+		<p>Edit each side independently, then merge via the P0-S04b transform pipeline.</p>
+		<div class="grid">
+			<div class="panel">
+				<h2>Client A</h2>
+				<div id="editor-a"><p>Hello</p></div>
+			</div>
+			<div class="panel">
+				<h2>Client B</h2>
+				<div id="editor-b"><p>Hello</p></div>
+			</div>
+		</div>
+		<button type="button" id="merge-btn">Merge</button>
+		<p id="merge-status" aria-live="polite"></p>
+		<script type="module" src="./two-state-merge.ts"></script>
+	</body>
+</html>

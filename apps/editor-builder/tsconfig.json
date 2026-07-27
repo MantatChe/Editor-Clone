@@ -1,0 +1,19 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "../..",
+    "outDir": "dist",
+    "noEmit": true,
+    "baseUrl": "../..",
+    "paths": {
+      "@editor-clone/builder-analysis": ["packages/builder-analysis/src/index.ts"],
+      "@editor-clone/builder-export": ["packages/builder-export/src/index.ts"],
+      "@editor-clone/builder-manifest": ["packages/builder-manifest/src/index.ts"],
+      "@editor-clone/builder-preview": ["packages/builder-preview/src/index.ts"],
+      "@editor-clone/builder-preview/classic": ["packages/builder-preview/src/classic-adapter.ts"],
+      "@editor-clone/builder-resolver": ["packages/builder-resolver/src/index.ts"],
+      "@editor-clone/builder-ui": ["packages/builder-ui/src/index.ts"]
+    }
+  },
+  "include": ["src/**/*", "tests/**/*", "index.html", "vite.config.ts", "vitest.config.ts"]
+}

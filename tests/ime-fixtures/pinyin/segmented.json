@@ -1,0 +1,15 @@
+{
+  "name": "pinyin-segmented",
+  "description": "Two consecutive Pinyin compositions: ni → 你, hao → 好",
+  "events": [
+    { "type": "compositionstart" },
+    { "type": "compositionupdate", "data": "ni" },
+    { "type": "compositionend", "data": "你" },
+    { "type": "compositionstart" },
+    { "type": "compositionupdate", "data": "hao" },
+    { "type": "compositionend", "data": "好" }
+  ],
+  "expectedModelJson": {
+    "text": "你好"
+  }
+}

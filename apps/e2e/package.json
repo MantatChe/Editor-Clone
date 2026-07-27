@@ -1,0 +1,25 @@
+{
+  "name": "@editor-clone-app/e2e",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Playwright browser smoke gate — catches runtime bugs invisible to happy-dom.",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test --config playwright.config.ts --project=chromium",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@editor-clone/cloud-services-client": "workspace:*",
+    "@editor-clone/collaboration-core": "workspace:*",
+    "@editor-clone/collaboration-server": "workspace:*",
+    "@editor-clone/engine": "workspace:*",
+    "@playwright/test": "^1.60.0",
+    "fast-check": "^4.8.0",
+    "@editor-clone/headless-editor": "workspace:*",
+    "@editor-clone/json-data": "workspace:*",
+    "@editor-clone/react": "workspace:*",
+    "@editor-clone/static-renderer": "workspace:*",
+    "@editor-clone/vue": "workspace:*"
+  }
+}

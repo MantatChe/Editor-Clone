@@ -1,0 +1,21 @@
+{
+  "name": "pinyin-empty-commit",
+  "description": "pinyin-empty-commit",
+  "initialModel": [
+    {
+      "text": "z"
+    }
+  ],
+  "events": [
+    {
+      "type": "compositionstart"
+    },
+    {
+      "type": "compositionend",
+      "data": ""
+    }
+  ],
+  "expectedModelJson": {
+    "text": "z"
+  }
+}

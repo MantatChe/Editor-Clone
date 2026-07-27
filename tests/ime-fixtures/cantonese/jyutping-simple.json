@@ -1,0 +1,17 @@
+{
+  "name": "cantonese-jyutping-simple",
+  "description": "cantonese-jyutping-simple",
+  "initialModel": [],
+  "events": [
+    {
+      "type": "compositionstart"
+    },
+    {
+      "type": "compositionend",
+      "data": "廣"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "廣"
+  }
+}

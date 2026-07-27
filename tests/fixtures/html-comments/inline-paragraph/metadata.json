@@ -1,0 +1,8 @@
+{
+  "source": "html-comments",
+  "generator": "synthetic-html",
+  "created": "2026-06-12",
+  "license": "MIT",
+  "category": "inline-paragraph",
+  "notes": "Plain HTML comment preserved as htmlComment inline object between text nodes."
+}

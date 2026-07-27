@@ -1,0 +1,17 @@
+{
+  "name": "wubi-double-char",
+  "description": "wubi-double-char",
+  "initialModel": [],
+  "events": [
+    {
+      "type": "compositionstart"
+    },
+    {
+      "type": "compositionend",
+      "data": "中国"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "中国"
+  }
+}

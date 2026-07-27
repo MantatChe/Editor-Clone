@@ -1,0 +1,14 @@
+{
+  "name": "undo-after-ime-note",
+  "description": "undo-after-ime-note",
+  "initialModel": [],
+  "events": [
+    {
+      "type": "compositionend",
+      "data": "你"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "你"
+  }
+}

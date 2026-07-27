@@ -1,0 +1,13 @@
+{
+  "name": "japanese-kana-to-kanji",
+  "description": "Hiragana → Kanji conversion: あか → 赤",
+  "events": [
+    { "type": "compositionstart" },
+    { "type": "compositionupdate", "data": "あ" },
+    { "type": "compositionupdate", "data": "あか" },
+    { "type": "compositionend", "data": "赤" }
+  ],
+  "expectedModelJson": {
+    "text": "赤"
+  }
+}

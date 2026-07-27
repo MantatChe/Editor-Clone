@@ -1,0 +1,8 @@
+{
+  "typing-insert-200": 250,
+  "selection-move-1000": 200,
+  "downcast-large-document": 650,
+  "large-paste-40-paragraphs": 650,
+  "json-snapshot-roundtrip": 300,
+  "static-render-large-document": 750
+}

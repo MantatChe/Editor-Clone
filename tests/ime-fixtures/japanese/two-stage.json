@@ -1,0 +1,14 @@
+{
+  "name": "japanese-two-stage",
+  "description": "Multi-codepoint Japanese composition: にほん → 日本",
+  "events": [
+    { "type": "compositionstart" },
+    { "type": "compositionupdate", "data": "に" },
+    { "type": "compositionupdate", "data": "にほ" },
+    { "type": "compositionupdate", "data": "にほん" },
+    { "type": "compositionend", "data": "日本" }
+  ],
+  "expectedModelJson": {
+    "text": "日本"
+  }
+}

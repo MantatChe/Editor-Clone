@@ -1,0 +1,44 @@
+{
+  "name": "@editor-clone/builder-ui",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Framework-free state, rendering, export, and shell helpers for the editor builder UI (P23-S03).",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@editor-clone/builder-analysis": "workspace:*",
+    "@editor-clone/builder-export": "workspace:*",
+    "@editor-clone/builder-manifest": "workspace:*",
+    "@editor-clone/builder-resolver": "workspace:*"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.8"
+  }
+}

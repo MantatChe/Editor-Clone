@@ -1,0 +1,42 @@
+{
+  "name": "@editor-clone/paragraph",
+  "version": "0.0.1",
+  "license": "MIT",
+  "description": "Paragraph block plugin — schema, conversion, and always-one-block invariant (P0-S11).",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:fixtures": "vitest run tests/fixtures.test.ts"
+  },
+  "dependencies": {
+    "@editor-clone/utils": "workspace:*",
+    "@editor-clone/core": "workspace:*",
+    "@editor-clone/engine": "workspace:*",
+    "@editor-clone/ui": "workspace:*"
+  }
+}

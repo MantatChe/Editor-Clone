@@ -1,0 +1,53 @@
+{
+  "name": "@editor-clone/typing",
+  "version": "0.0.1",
+  "license": "MIT",
+  "description": "Typing plugin — beforeinput to model operations (P0-S12).",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@editor-clone/core": "workspace:*",
+    "@editor-clone/engine": "workspace:*",
+    "@editor-clone/paragraph": "workspace:*",
+    "@editor-clone/utils": "workspace:*"
+  },
+  "devDependencies": {
+    "@editor-clone/basic-styles": "workspace:*",
+    "@editor-clone/block-quote": "workspace:*",
+    "@editor-clone/code-block": "workspace:*",
+    "@editor-clone/enter": "workspace:*",
+    "@editor-clone/font": "workspace:*",
+    "@editor-clone/heading": "workspace:*",
+    "@editor-clone/image": "workspace:*",
+    "@editor-clone/link": "workspace:*",
+    "@editor-clone/list": "workspace:*",
+    "@editor-clone/table": "workspace:*"
+  }
+}

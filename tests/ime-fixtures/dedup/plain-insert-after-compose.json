@@ -1,0 +1,23 @@
+{
+  "name": "plain-insert-after-compose",
+  "description": "plain-insert-after-compose",
+  "initialModel": [
+    {
+      "text": "a"
+    }
+  ],
+  "events": [
+    {
+      "type": "compositionend",
+      "data": "b"
+    },
+    {
+      "type": "beforeinput",
+      "inputType": "insertText",
+      "data": "c"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "abc"
+  }
+}

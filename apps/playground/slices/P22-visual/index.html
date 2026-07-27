@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Editor Clone — P22 Visual Regression Harness</title>
+		<style>
+			:root {
+				font-family: Arial, Helvetica, sans-serif;
+				color: #1f2937;
+				background: #eef2f7;
+			}
+			* {
+				box-sizing: border-box;
+			}
+			body {
+				margin: 0;
+				padding: 24px;
+				min-width: 960px;
+			}
+			.visual-shell {
+				display: grid;
+				grid-template-columns: minmax(0, 1fr) 290px;
+				gap: 18px;
+				align-items: start;
+			}
+			.visual-editor-panel,
+			.visual-sidebars {
+				background: #fff;
+				border: 1px solid #cbd5e1;
+				border-radius: 12px;
+				box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+			}
+			.visual-editor-panel {
+				padding: 18px;
+			}
+			.visual-sidebars {
+				display: grid;
+				gap: 12px;
+				padding: 12px;
+			}
+			.visual-sidebar-slot:empty::before {
+				content: attr(data-empty-label);
+				display: block;
+				padding: 12px;
+				border: 1px dashed #cbd5e1;
+				border-radius: 8px;
+				color: #64748b;
+				font:
+					12px/1.4 Arial,
+					Helvetica,
+					sans-serif;
+			}
+			#editor {
+				min-height: 360px;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="visual-stage" class="visual-shell">
+			<main class="visual-editor-panel" aria-label="Visual regression editor surface">
+				<div id="editor">
+					<h2>Visual regression harness</h2>
+					<p>Stable browser-loaded surface for P22 visual baselines.</p>
+				</div>
+			</main>
+			<aside class="visual-sidebars" aria-label="Collaboration sidebars">
+				<section
+					id="comments-sidebar"
+					class="visual-sidebar-slot"
+					data-empty-label="Comments sidebar"
+				></section>
+				<section
+					id="track-changes-sidebar"
+					class="visual-sidebar-slot"
+					data-empty-label="Track changes sidebar"
+				></section>
+			</aside>
+		</div>
+		<script type="module" src="./main.ts"></script>
+	</body>
+</html>

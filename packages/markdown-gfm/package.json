@@ -1,0 +1,53 @@
+{
+  "name": "@editor-clone/markdown-gfm",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "GFM Markdown getData/setData processor for the clean-room editor (P8-S04).",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@editor-clone/clipboard": "workspace:*",
+    "@editor-clone/core": "workspace:*",
+    "@editor-clone/engine": "workspace:*",
+    "@editor-clone/utils": "workspace:*",
+    "marked": "^12.0.0"
+  },
+  "devDependencies": {
+    "@editor-clone/admonition": "workspace:*",
+    "@editor-clone/basic-styles": "workspace:*",
+    "@editor-clone/code-block": "workspace:*",
+    "@editor-clone/details": "workspace:*",
+    "@editor-clone/footnote": "workspace:*",
+    "@editor-clone/list": "workspace:*",
+    "@editor-clone/paragraph": "workspace:*",
+    "@editor-clone/table": "workspace:*",
+    "@editor-clone/todo-list": "workspace:*"
+  }
+}

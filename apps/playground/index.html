@@ -1,0 +1,48 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: MIT -->
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Editor Clone — Playground</title>
+		<style>
+			:root {
+				font-family: ui-sans-serif, system-ui, sans-serif;
+				color-scheme: light dark;
+			}
+			body {
+				margin: 0;
+				padding: 4rem 2rem;
+				max-width: 60rem;
+				margin-inline: auto;
+				line-height: 1.6;
+			}
+			code {
+				background: rgba(127, 127, 127, 0.15);
+				padding: 0.1rem 0.35rem;
+				border-radius: 4px;
+				font-family: ui-monospace, SFMono-Regular, monospace;
+			}
+		</style>
+	</head>
+	<body>
+		<h1>Editor Clone — Playground</h1>
+		<p>Phase 0 walking-skeleton demos. Pick one:</p>
+		<ul>
+			<li>
+				<a href="/slices/P0-S12/index.html"><strong>ClassicEditor</strong></a>
+				— typing, bold (button / Ctrl+B / Cmd+B on macOS), undo/redo, IME.
+			</li>
+			<li>
+				<a href="/slices/P0-S12/two-state-merge.html"><strong>Two-EditorState OT merge</strong></a>
+				— two independent editors → transformed &amp; merged via the OT pipeline.
+			</li>
+			<li>
+				<a href="/slices/P21-headless/index.html"><strong>P21 HeadlessEditor</strong></a>
+				— host-owned editable, no classic toolbar chrome.
+			</li>
+		</ul>
+		<div id="status"></div>
+		<script type="module" src="/src/main.ts"></script>
+	</body>
+</html>

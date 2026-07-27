@@ -1,0 +1,13 @@
+{
+  "name": "pinyin-rollback",
+  "description": "User starts a Pinyin composition, then cancels (compositionend with empty data).",
+  "events": [
+    { "type": "compositionstart" },
+    { "type": "compositionupdate", "data": "n" },
+    { "type": "compositionupdate", "data": "" },
+    { "type": "compositionend", "data": "" }
+  ],
+  "expectedModelJson": {
+    "text": ""
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "@editor-clone/asset-server",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Reference clean-room in-memory asset server for the editor asset manager.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "fastify": "^5.6.2",
+    "pino": "^9.14.0"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "bold-inside-outside",
+  "description": "Cursor INSIDE a bold run; multi-character composition lands inside the run with bold:true preserved.",
+  "initialModel": [
+    { "text": "ab", "attributes": { "bold": true } },
+    { "text": "cd", "attributes": { "bold": true } }
+  ],
+  "events": [
+    { "type": "compositionstart" },
+    { "type": "compositionupdate", "data": "x" },
+    { "type": "compositionupdate", "data": "xy" },
+    { "type": "compositionend", "data": "测试" }
+  ],
+  "expectedModelJson": {
+    "children": [{ "text": "abcd测试", "attributes": { "bold": true } }]
+  }
+}

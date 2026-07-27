@@ -1,0 +1,8 @@
+{
+  "source": "html-embed",
+  "generator": "synthetic-html",
+  "created": "2026-06-12",
+  "license": "MIT",
+  "category": "basic-block",
+  "notes": "Canonical raw-html-embed wrapper preserved verbatim through htmlEmbed/htmlContent round-trip."
+}

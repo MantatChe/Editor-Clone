@@ -1,0 +1,15 @@
+{
+  "name": "pinyin-dead-key",
+  "description": "pinyin-dead-key",
+  "initialModel": [],
+  "events": [
+    {
+      "type": "beforeinput",
+      "inputType": "insertText",
+      "data": "é"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "é"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "pinyin-multi-segment-long",
+  "description": "pinyin-multi-segment-long",
+  "initialModel": [],
+  "events": [
+    {
+      "type": "compositionstart"
+    },
+    {
+      "type": "compositionupdate",
+      "data": "bei"
+    },
+    {
+      "type": "compositionupdate",
+      "data": "beijing"
+    },
+    {
+      "type": "compositionend",
+      "data": "北京"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "北京"
+  }
+}

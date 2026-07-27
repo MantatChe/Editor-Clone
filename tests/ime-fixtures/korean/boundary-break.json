@@ -1,0 +1,21 @@
+{
+  "name": "korean-boundary-break",
+  "description": "korean-boundary-break",
+  "initialModel": [
+    {
+      "text": "가"
+    }
+  ],
+  "events": [
+    {
+      "type": "compositionstart"
+    },
+    {
+      "type": "compositionend",
+      "data": "나"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "가나"
+  }
+}

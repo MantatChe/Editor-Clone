@@ -1,0 +1,25 @@
+{
+  "name": "pinyin-abort-segment",
+  "description": "pinyin-abort-segment",
+  "initialModel": [
+    {
+      "text": "ab"
+    }
+  ],
+  "events": [
+    {
+      "type": "compositionstart"
+    },
+    {
+      "type": "compositionupdate",
+      "data": "x"
+    },
+    {
+      "type": "compositionend",
+      "data": ""
+    }
+  ],
+  "expectedModelJson": {
+    "text": "ab"
+  }
+}

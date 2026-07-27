@@ -1,0 +1,13 @@
+{
+  "name": "abort-mid-update",
+  "description": "Aborted composition (empty data on end) produces no model text",
+  "events": [
+    { "type": "compositionstart" },
+    { "type": "compositionupdate", "data": "n" },
+    { "type": "compositionupdate", "data": "ni" },
+    { "type": "compositionend", "data": "" }
+  ],
+  "expectedModelJson": {
+    "children": []
+  }
+}

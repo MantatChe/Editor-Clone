@@ -1,0 +1,28 @@
+{
+  "name": "bold-undo-trailing",
+  "description": "bold-undo-trailing",
+  "initialModel": [
+    {
+      "text": "x",
+      "attributes": {
+        "bold": true
+      }
+    }
+  ],
+  "events": [
+    {
+      "type": "compositionend",
+      "data": "y"
+    }
+  ],
+  "expectedModelJson": {
+    "children": [
+      {
+        "text": "xy",
+        "attributes": {
+          "bold": true
+        }
+      }
+    ]
+  }
+}

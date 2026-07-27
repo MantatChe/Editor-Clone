@@ -1,0 +1,18 @@
+{
+  "name": "pinyin-replacement-text",
+  "description": "pinyin-replacement-text",
+  "initialModel": [],
+  "events": [
+    {
+      "type": "compositionstart"
+    },
+    {
+      "type": "beforeinput",
+      "inputType": "insertReplacementText",
+      "data": "好"
+    }
+  ],
+  "expectedModelJson": {
+    "text": "好"
+  }
+}

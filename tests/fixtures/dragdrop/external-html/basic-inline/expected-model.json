@@ -1,0 +1,16 @@
+{
+  "root": [
+    {
+      "name": "paragraph",
+      "children": [{ "name": "$text", "text": "" }]
+    },
+    {
+      "name": "paragraph",
+      "children": [
+        { "name": "$text", "text": "Drop " },
+        { "name": "bold", "children": [{ "name": "$text", "text": "bold" }] },
+        { "name": "$text", "text": " text" }
+      ]
+    }
+  ]
+}

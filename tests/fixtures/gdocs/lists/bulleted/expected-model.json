@@ -1,0 +1,19 @@
+{
+  "root": [
+    {
+      "name": "list",
+      "children": [
+        {
+          "name": "listItem",
+          "attributes": { "listType": "bulleted", "listIndent": 0 },
+          "text": "Alpha"
+        },
+        {
+          "name": "listItem",
+          "attributes": { "listType": "bulleted", "listIndent": 0 },
+          "text": "Beta"
+        }
+      ]
+    }
+  ]
+}

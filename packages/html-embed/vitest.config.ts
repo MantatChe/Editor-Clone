@@ -1,0 +1,23 @@
+// SPDX-License-Identifier: MIT
+import { defineConfig } from 'vitest/config';
+import { resolve } from 'node:path';
+
+const root = resolve(import.meta.dirname);
+
+export default defineConfig({
+	resolve: {
+		alias: {
+			'@editor-clone/engine': resolve(root, '../engine/src/index.ts'),
+			'@editor-clone/core': resolve(root, '../core/src/index.ts'),
+			'@editor-clone/paragraph': resolve(root, '../paragraph/src/index.ts'),
+			'@editor-clone/utils': resolve(root, '../utils/src/index.ts'),
+			'@editor-clone/ui': resolve(root, '../ui/src/index.ts'),
+			'@editor-clone/widget': resolve(root, '../widget/src/index.ts'),
+			'@editor-clone/general-html-support': resolve(root, '../general-html-support/src/index.ts'),
+		},
+	},
+	test: {
+		environment: 'happy-dom',
+		passWithNoTests: true,
+	},
+});

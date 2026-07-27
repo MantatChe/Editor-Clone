@@ -1,0 +1,14 @@
+{
+  "name": "wubi-simple",
+  "description": "Wubi commit: 'wbm' → 中",
+  "events": [
+    { "type": "compositionstart" },
+    { "type": "compositionupdate", "data": "w" },
+    { "type": "compositionupdate", "data": "wb" },
+    { "type": "compositionupdate", "data": "wbm" },
+    { "type": "compositionend", "data": "中" }
+  ],
+  "expectedModelJson": {
+    "text": "中"
+  }
+}
