@@ -2,7 +2,7 @@
 
 ## Clean-room boundary
 
-This slice was implemented from the local architecture notes for presence/awareness and the existing serialized model-position types. No Reference Editor/CKSource source, package code, generated bundles, or docs were inspected.
+This slice was implemented from the local architecture notes for presence/awareness and the existing serialized model-position types. No the reference editor vendor source, package code, generated bundles, or docs were inspected.
 
 ## Behaviour shipped
 

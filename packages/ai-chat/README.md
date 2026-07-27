@@ -43,4 +43,4 @@ editor.execute('aiChatInsert');
 
 ## Clean-room note
 
-No Reference Editor/CKSource implementation, documentation, or generated bundle was used to build this package.
+No the reference editor vendor implementation, documentation, or generated bundle was used to build this package.

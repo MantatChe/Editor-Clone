@@ -2,7 +2,7 @@
 
 ## Scope
 
-Implement semantic callout/admonition blocks without inspecting Reference Editor/CKSource sources. The feature is model-owned rather than a style-only class so comments, track changes, collaboration operations, copy/paste, and Markdown I/O have stable anchors.
+Implement semantic callout/admonition blocks without inspecting the reference editor vendor sources. The feature is model-owned rather than a style-only class so comments, track changes, collaboration operations, copy/paste, and Markdown I/O have stable anchors.
 
 ## Model
 

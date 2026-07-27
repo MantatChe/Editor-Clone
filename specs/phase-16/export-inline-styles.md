@@ -30,4 +30,4 @@ const html = inlineStyles('<style>.lead{color:red}</style><p class="lead">Hello<
 
 ## Clean-room note
 
-No Reference Editor/CKSource implementation, documentation, or generated bundle was used. The helper is a local clean-room CSS cascade implementation built against project-owned tests.
+No the reference editor vendor implementation, documentation, or generated bundle was used. The helper is a local clean-room CSS cascade implementation built against project-owned tests.

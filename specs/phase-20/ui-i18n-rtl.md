@@ -23,4 +23,4 @@ Provide a clean-room, dependency-free UI internationalization layer for editor c
 
 ## Clean-room notes
 
-This slice uses only local project abstractions and standard BCP-47 direction heuristics. No Reference Editor or CKSource source, generated bundles, or documentation were inspected.
+This slice uses only local project abstractions and standard BCP-47 direction heuristics. No the reference editor vendor source, generated bundles, or documentation were inspected.

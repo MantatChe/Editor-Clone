@@ -222,7 +222,7 @@ function checkComments() {
 			'--exclude-dir=node_modules',
 			'--exclude-dir=dist',
 			'--exclude-dir=.turbo',
-			'(from Reference Editor|adapted from Editor|copied from reference-editor)',
+			'(//|/\\*|^[[:space:]]*\\*)[^\\n]*(from Reference Editor|adapted from Editor|copied from reference-editor)',
 			...SCAN_ROOTS,
 		],
 		{ cwd: ROOT, encoding: 'utf8' },

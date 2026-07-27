@@ -20,7 +20,7 @@ Status: implemented as `@editor-clone/block-selection` and `@editor-clone/drag-h
 
 ## Clean-room note
 
-No Reference Editor/CKSource implementation, documentation, or generated bundle was used.
+No the reference editor vendor implementation, documentation, or generated bundle was used.
 
 # P18-S05 — Block Move + Drag Reordering
 

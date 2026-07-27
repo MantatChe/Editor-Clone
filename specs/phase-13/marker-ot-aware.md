@@ -2,7 +2,7 @@
 
 ## Clean-room boundary
 
-This slice was implemented from the local operation model and existing clean-room OT matrix only. No Reference Editor/CKSource source or package code was inspected.
+This slice was implemented from the local operation model and existing clean-room OT matrix only. No the reference editor vendor source or package code was inspected.
 
 ## Behaviour shipped
 

@@ -28,4 +28,4 @@ P21-S02 adds `@editor-clone/react`, a thin React integration layer over `@editor
 ## Acceptance coverage
 
 - Unit coverage mounts the component with React DOM, verifies ready/change callbacks and rendered data, verifies unmount destroy/detach, and verifies command-state hook execution against the public command API.
-- Clean-room note: no Reference Editor/CKSource source, docs, or generated bundle was inspected for this slice.
+- Clean-room note: no the reference editor vendor source, docs, or generated bundle was inspected for this slice.

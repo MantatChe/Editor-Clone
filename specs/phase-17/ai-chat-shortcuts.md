@@ -21,4 +21,4 @@ Status: implemented as an additive extension to `@editor-clone/ai-chat`.
 
 ## Clean-room note
 
-No Reference Editor/CKSource implementation, documentation, or generated bundle was used.
+No the reference editor vendor implementation, documentation, or generated bundle was used.

@@ -1,6 +1,6 @@
 # P14-S05 — Mentions integrate with collaboration
 
-Clean-room scope: no Reference Editor/CKSource source, docs, packages, or generated bundles were inspected.
+Clean-room scope: no the reference editor vendor source, docs, packages, or generated bundles were inspected.
 
 Acceptance covered:
 

@@ -17,4 +17,4 @@ Status: implemented as `@editor-clone/ai-quick-actions`.
 
 This package depends on `@editor-clone/ai-core` only for the provider interface and stream chunks. It ships no provider SDK, endpoint, key, or vendor-specific integration. The integrator supplies the provider and can route requests through `@editor-clone/ai-gateway` or any compatible gateway.
 
-No Reference Editor/CKSource implementation, documentation, or generated bundle was used.
+No the reference editor vendor implementation, documentation, or generated bundle was used.

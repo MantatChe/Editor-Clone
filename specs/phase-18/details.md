@@ -2,7 +2,7 @@
 
 ## Scope
 
-Implement semantic collapsible sections without copying or inspecting Reference Editor/CKSource sources. The feature owns a model structure that is stable for collaboration, copy/paste, and later admonition/technical-writing extensions.
+Implement semantic collapsible sections without copying or inspecting the reference editor vendor sources. The feature owns a model structure that is stable for collaboration, copy/paste, and later admonition/technical-writing extensions.
 
 ## Model
 

@@ -36,4 +36,4 @@ Those attributes are restored to their previous values on detach.
 
 - Unit coverage validates creating a ready editor without `ui`, public commands/model/data/conversion/events, host mount without replacement, host bootstrap from an element, full detach, observer cleanup, attribute restoration, and no stale DOM writes after detach.
 - The engine view document exposes renderer detach support so headless remount/detach cycles do not leak renderer writes into old hosts.
-- Clean-room note: no Reference Editor/CKSource source, docs, or generated bundle was inspected for this slice.
+- Clean-room note: no the reference editor vendor source, docs, or generated bundle was inspected for this slice.

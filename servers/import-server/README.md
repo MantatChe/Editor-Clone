@@ -30,4 +30,4 @@ The same routes also accept raw `application/vnd.openxmlformats-officedocument.w
 }
 ```
 
-The implementation is independent from Reference Editor/CKSource code and uses only permissively licensed server-side document-conversion dependencies.
+The implementation is independent from the reference editor vendor code and uses only permissively licensed server-side document-conversion dependencies.

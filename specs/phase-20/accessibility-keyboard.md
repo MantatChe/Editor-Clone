@@ -46,4 +46,4 @@ The audit intentionally checks deterministic acceptance criteria rather than rel
 
 ## Clean-room notes
 
-This slice uses only local project abstractions and WAI-ARIA/APG concepts. No Reference Editor or CKSource source, generated bundles, or documentation were inspected.
+This slice uses only local project abstractions and WAI-ARIA/APG concepts. No the reference editor vendor source, generated bundles, or documentation were inspected.

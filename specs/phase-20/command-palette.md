@@ -50,4 +50,4 @@ An action definition may specify a `commandName` plus `commandArgs`, or an expli
 
 - Unit coverage validates config parsing, search scoring, built-in command filtering, feature flags, disabled command state, plugin/config contribution hooks, Ctrl+K opening, Arrow/Enter execution, command arguments, Escape focus return, and composition suppression.
 - Browser coverage validates ClassicEditor integration for opening, searching/executing a formatting command, converting a block, and command-palette composition suppression.
-- Clean-room note: no Reference Editor/CKSource source, docs, or generated bundle was inspected for this slice.
+- Clean-room note: no the reference editor vendor source, docs, or generated bundle was inspected for this slice.

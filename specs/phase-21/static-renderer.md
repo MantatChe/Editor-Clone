@@ -27,4 +27,4 @@ P21-S04 adds `@editor-clone/static-renderer`, a deterministic HTML rendering fac
 ## Acceptance coverage
 
 - Unit coverage validates deterministic HTML rendering from source data, rendering an existing headless editor without UI, and destruction of internally-created editors.
-- Clean-room note: no Reference Editor/CKSource source, docs, or generated bundle was inspected for this slice.
+- Clean-room note: no the reference editor vendor source, docs, or generated bundle was inspected for this slice.

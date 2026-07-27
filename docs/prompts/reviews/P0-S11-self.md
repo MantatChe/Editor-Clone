@@ -69,7 +69,7 @@ Scope: `@editor-clone/paragraph`, `@editor-clone/basic-styles` — schema/conver
 | Finding                                                                  | Severity      | Treatment                                                 |
 | ------------------------------------------------------------------------ | ------------- | --------------------------------------------------------- |
 | No `data-editor-*` attributes                                               | PASS          | Only `data-editor-clone-*` via existing ButtonView.          |
-| No `Reference EditorError` / cksource references                                 | PASS          | Grep-verified across new packages.                        |
+| No `reference editor errors or vendor identifiers references                                 | PASS          | Grep-verified across new packages.                        |
 | Bold icon is original inline SVG with license comment                    | PASS          | `boldicon.ts`; license gate comment scan passes.          |
 | Spec citations: HTML LS `<strong>`/`<b>`, ARIA APG toggle, Editing TF    | PASS          | JSDoc in `boldediting.ts`, `boldcommand.ts`, `boldui.ts`. |
 | AttributeElement priority `5` documented (W3C ascending)                 | PASS          | `BOLD_ATTR_PRIORITY` in `boldediting.ts`.                 |

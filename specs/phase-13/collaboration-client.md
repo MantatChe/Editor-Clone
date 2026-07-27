@@ -2,7 +2,7 @@
 
 ## Clean-room boundary
 
-This slice was implemented from the local Phase 13 plan, the repository's own operation serialization/OT APIs, and the P13-S05 awareness/shared-WebSocket shape. No Reference Editor/CKSource source, package code, generated bundles, or docs were inspected.
+This slice was implemented from the local Phase 13 plan, the repository's own operation serialization/OT APIs, and the P13-S05 awareness/shared-WebSocket shape. No the reference editor vendor source, package code, generated bundles, or docs were inspected.
 
 ## Behaviour shipped
 

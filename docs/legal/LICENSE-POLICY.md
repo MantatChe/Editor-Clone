@@ -102,7 +102,7 @@ Every piece of information that enters this codebase (prose, source code, design
 reference rich-text editor (the upstream project this clone targets) is **dual-licensed**:
 
 - GPL 2+ (the open-source half)
-- Commercial license (sold by CKSource)
+- Commercial license (sold by the upstream vendor)
 
 Because **we have NOT purchased the commercial license**, every interaction with the reference rich-text editor codebase is governed by GPL 2+. Therefore, the entire `https://github.com/reference-editor/reference-editor` repository and every `@reference-editor/*` npm package is **Class C** for our purposes.
 
@@ -284,6 +284,7 @@ CI rejects any direct or transitive dependency not on this list. Adding a new de
 | Package                            | License      | Purpose                        |
 | ---------------------------------- | ------------ | ------------------------------ |
 | `typescript`                       | Apache-2.0   | Compiler                       |
+| `tsx`                              | MIT          | TypeScript script runner       |
 | `vite`                             | MIT          | Bundler and dev server         |
 | `tsup`                             | MIT          | Library bundling (CJS/ESM/dts) |
 | `turbo`                            | MIT          | Monorepo task orchestration    |

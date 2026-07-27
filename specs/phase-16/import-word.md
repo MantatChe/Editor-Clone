@@ -44,4 +44,4 @@ await editor.execute('importWord', { file: buffer, apply: false });
 
 ## Clean-room note
 
-No Reference Editor/CKSource implementation, documentation, or generated bundle was used. The implementation uses only local clean-room packages and permissively licensed third-party dependencies declared in the repository allowlist.
+No the reference editor vendor implementation, documentation, or generated bundle was used. The implementation uses only local clean-room packages and permissively licensed third-party dependencies declared in the repository allowlist.

@@ -283,7 +283,7 @@ describe('MediaEmbedEditing', () => {
 
 	it('recognizes Google Maps shared URL variants (#2762 corpus replay)', () => {
 		const urls = [
-			'https://www.google.com/maps/place/CKSource/@52.2551735,20.986658,18z/data=!4m13',
+			'https://www.google.com/maps/place/the upstream vendor/@52.2551735,20.986658,18z/data=!4m13',
 			'https://maps.google.com/?cid=15466752940393540901',
 			'https://goo.gl/maps/f1TKzBWv1wx',
 			'https://maps.app.goo.gl/TbE48BEThGu4VeAu7',

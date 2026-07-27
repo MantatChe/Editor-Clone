@@ -25,4 +25,4 @@ The package accepts any `AiProvider` from `@editor-clone/ai-core`. It does not i
 
 ## Clean-room note
 
-No Reference Editor/CKSource implementation, documentation, or generated bundle was used.
+No the reference editor vendor implementation, documentation, or generated bundle was used.

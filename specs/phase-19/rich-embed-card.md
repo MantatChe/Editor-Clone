@@ -57,4 +57,4 @@ The package performs no remote fetches and ships no third-party provider parser.
 
 - Unit coverage validates URL/text normalization, schema and command registration, metadata resolver insertion, fallback link behavior, paste conversion, paste fallback, HTML round-tripping, editing widgets, and toolbar prefill.
 - Browser P19 probes validate Classic editor toolbar availability, command-driven card insertion, model snapshots, semantic fallback HTML, editing widget rendering, selected-card updates, and single-URL paste fallback without metadata.
-- Clean-room note: no Reference Editor/CKSource source, docs, or generated bundle was inspected for this slice.
+- Clean-room note: no the reference editor vendor source, docs, or generated bundle was inspected for this slice.

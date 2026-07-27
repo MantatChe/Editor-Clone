@@ -29,6 +29,7 @@ allowed:
 
   # --- 4.5 Build tooling ---
   - { name: 'typescript', license: 'Apache-2.0', category: 'build-tooling' }
+  - { name: 'tsx', license: 'MIT', category: 'build-tooling' }
   - { name: 'tsup', license: 'MIT', category: 'build-tooling' }
   - { name: 'vite', license: 'MIT', category: 'build-tooling' }
   - { name: 'turbo', license: 'MIT', category: 'build-tooling' }

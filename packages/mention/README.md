@@ -6,4 +6,4 @@ Clean-room mention feature for Editor Clone.
 - `MentionSuggestionsView` renders feed results with safe `textContent` only.
 - `MentionCollaboration` lives under `src/collab/**` and bridges inserted user mentions into the comments package: it creates a comment-thread anchor around the mention and calls the integrator `onNotify` hook.
 
-No Reference Editor/CKSource source, generated bundles, or docs were inspected while implementing this package.
+No the reference editor vendor source, generated bundles, or docs were inspected while implementing this package.

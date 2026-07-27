@@ -29,4 +29,4 @@ await editor.execute('aiReviewAccept', { issueId: session.issues[0].id });
 
 ## Clean-room note
 
-No Reference Editor/CKSource implementation, documentation, or generated bundle was used to build this package.
+No the reference editor vendor implementation, documentation, or generated bundle was used to build this package.

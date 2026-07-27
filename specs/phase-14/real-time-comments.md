@@ -2,7 +2,7 @@
 
 ## Clean-room boundary
 
-This slice was implemented from the local Phase 14 plan, the repository's own model marker/data-conversion APIs, and the clean-room collaboration package surfaces. No Reference Editor/CKSource source, package code, generated bundles, or docs were inspected.
+This slice was implemented from the local Phase 14 plan, the repository's own model marker/data-conversion APIs, and the clean-room collaboration package surfaces. No the reference editor vendor source, package code, generated bundles, or docs were inspected.
 
 ## Behaviour shipped
 

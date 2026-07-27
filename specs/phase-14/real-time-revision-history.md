@@ -2,7 +2,7 @@
 
 ## Clean-room boundary
 
-This slice was implemented from the local Phase 14 plan plus the repository's own core editor, data, command, observable, and UI APIs. No Reference Editor/CKSource source, package code, generated bundles, or docs were inspected.
+This slice was implemented from the local Phase 14 plan plus the repository's own core editor, data, command, observable, and UI APIs. No the reference editor vendor source, package code, generated bundles, or docs were inspected.
 
 ## Behaviour shipped
 

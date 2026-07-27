@@ -41,5 +41,5 @@ highlighted.
   and fall back to undecorated plain text.
 - Browser smoke covers typing after highlighted tokens so text offsets remain
   stable after CSS Highlight ranges are present.
-- Clean-room note: no Reference Editor/CKSource source, docs, or generated bundle was
+- Clean-room note: no the reference editor vendor source, docs, or generated bundle was
   inspected for this slice.

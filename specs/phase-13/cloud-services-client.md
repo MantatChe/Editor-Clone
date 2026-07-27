@@ -2,7 +2,7 @@
 
 ## Clean-room boundary
 
-This slice was implemented from the local Phase 13 plan plus the repository's own collaboration and awareness protocols. No Reference Editor/CKSource source, package code, generated bundles, or docs were inspected.
+This slice was implemented from the local Phase 13 plan plus the repository's own collaboration and awareness protocols. No the reference editor vendor source, package code, generated bundles, or docs were inspected.
 
 ## Behaviour shipped
 

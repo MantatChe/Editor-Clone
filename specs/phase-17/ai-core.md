@@ -42,4 +42,4 @@ const provider = new HttpStreamingAiProvider({
 
 ## Clean-room note
 
-No Reference Editor/CKSource implementation, documentation, or generated bundle was used. The package is built from the local Phase 17 plan and project-owned tests only.
+No the reference editor vendor implementation, documentation, or generated bundle was used. The package is built from the local Phase 17 plan and project-owned tests only.

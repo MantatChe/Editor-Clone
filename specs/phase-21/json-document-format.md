@@ -34,4 +34,4 @@ The facade intentionally wraps the engine snapshot format instead of inventing a
 ## Acceptance coverage
 
 - Unit coverage validates HTML-independent round-trip export/import through a headless editor and rejection of unsafe JSON shapes with recoverable validation output.
-- Clean-room note: no Reference Editor/CKSource source, docs, or generated bundle was inspected for this slice.
+- Clean-room note: no the reference editor vendor source, docs, or generated bundle was inspected for this slice.

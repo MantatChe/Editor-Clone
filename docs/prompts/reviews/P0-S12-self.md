@@ -72,7 +72,7 @@ Scope: `@editor-clone/typing`, `@editor-clone/undo`, `@editor-clone/clipboard`, 
 
 | Finding                                                                                 | Severity      | Treatment                                                       |
 | --------------------------------------------------------------------------------------- | ------------- | --------------------------------------------------------------- |
-| No `data-editor-*` / `Reference EditorError` / cksource references                                 | PASS          | Grep-verified across new packages.                              |
+| No `data-editor-*` / `reference editor errors or vendor identifiers references                                 | PASS          | Grep-verified across new packages.                              |
 | Spec citations: Input Events LS, UI Events composition, Editing TF, OT transform papers | PASS          | JSDoc in `typing.ts`, `undoediting.ts`, `classiceditor.ts`.     |
 | SPDX header on every new `.ts` file                                                     | PASS          | Verified on package `src/` trees.                               |
 | No new runtime dependencies                                                             | PASS          | Workspace packages only; `tools/dependency-rules.json` updated. |

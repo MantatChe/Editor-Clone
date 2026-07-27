@@ -10,4 +10,4 @@ P23-S01 adds `@editor-clone/builder-manifest`, the typed registry that describes
 - Built-in presets cover Minimal, Classic, Blog, Email, Docs, Technical Writing, Collaboration, Media-heavy, Full Featured, and AI-assisted.
 - State encoding is deterministic and URL-safe for share links.
 - The registry rejects duplicate feature and preset ids.
-- Clean-room note: no Reference Editor/CKSource source, docs, or generated bundle was inspected for this slice.
+- Clean-room note: no the reference editor vendor source, docs, or generated bundle was inspected for this slice.

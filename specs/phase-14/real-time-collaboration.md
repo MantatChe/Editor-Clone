@@ -2,7 +2,7 @@
 
 ## Clean-room boundary
 
-This slice was implemented from the local Phase 14 plan, the repository's own model operation serialization, collaboration protocol, awareness protocol, cloud-services client, and OT transform matrix. No Reference Editor/CKSource source, package code, generated bundles, or docs were inspected.
+This slice was implemented from the local Phase 14 plan, the repository's own model operation serialization, collaboration protocol, awareness protocol, cloud-services client, and OT transform matrix. No the reference editor vendor source, package code, generated bundles, or docs were inspected.
 
 ## Behaviour shipped
 

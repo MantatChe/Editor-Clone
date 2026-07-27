@@ -2,7 +2,7 @@
 
 ## Clean-room boundary
 
-This slice was implemented from the local Phase 13 plan, the repository's own collaboration wire envelope, snapshot/replay APIs, and OT transform matrix. No Reference Editor/CKSource source, package code, generated bundles, or docs were inspected.
+This slice was implemented from the local Phase 13 plan, the repository's own collaboration wire envelope, snapshot/replay APIs, and OT transform matrix. No the reference editor vendor source, package code, generated bundles, or docs were inspected.
 
 ## Behaviour shipped
 

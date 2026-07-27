@@ -20,4 +20,4 @@ Status: implemented as `@editor-clone/gap-cursor`.
 
 ## Clean-room note
 
-No Reference Editor/CKSource implementation, documentation, or generated bundle was used.
+No the reference editor vendor implementation, documentation, or generated bundle was used.

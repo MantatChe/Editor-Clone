@@ -72,5 +72,5 @@ Default item groups:
   composition suppression.
 - Browser coverage validates ClassicEditor/playground integration for table and
   image widget toolbars plus keyboard access/IME suppression.
-- Clean-room note: no Reference Editor/CKSource source, docs, or generated bundle was
+- Clean-room note: no the reference editor vendor source, docs, or generated bundle was
   inspected for this slice.

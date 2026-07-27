@@ -57,7 +57,7 @@ P3-S04 adds a per-list `listStyle` attribute and a `listStyle` toolbar dropdown 
 - PASS: mixed and stale state cannot make the dropdown report an incompatible current value because `_getValue()` filters through the same compatibility check.
 - PASS: default clearing still works for both numbered and bulleted lists because clearing bypasses compatibility filtering.
 - PASS: invalid config/input values are normalized to `null` and never written as model attributes.
-- PASS: no Editor/CKSource imports, no Reference Editor docs/source references, and new package source carries MIT SPDX headers.
+- PASS: no the reference editor vendor imports, no Reference Editor docs/source references, and new package source carries MIT SPDX headers.
 
 ## Challenge against §4B / r2
 

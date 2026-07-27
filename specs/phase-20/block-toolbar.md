@@ -50,4 +50,4 @@ Unsupported type names are skipped; `paragraph` is restored if the configured li
 
 - Unit coverage validates duplicate selection semantics, copy-link id generation/downcast/upcast, rail opening/focus/Escape behavior, block type conversion, move/duplicate/copy-link UI actions, config parsing, and composition suppression.
 - Browser coverage validates ClassicEditor integration for visible rail placement, block type conversion, move/duplicate/delete actions, and persistent copy-link anchors.
-- Clean-room note: no Reference Editor/CKSource source, docs, or generated bundle was inspected for this slice.
+- Clean-room note: no the reference editor vendor source, docs, or generated bundle was inspected for this slice.

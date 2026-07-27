@@ -78,7 +78,7 @@ Scope: `@editor-clone/ui` — `View`, `Template`, `IconView`, `ButtonView`, `Tog
 | --------------------------------------------------------------------------------------- | ------------- | ---------------------------------------------------------------------------------------- |
 | No `data-editor-*` attributes — only `data-editor-clone-*`                                    | PASS          | Grep-verified across `packages/ui/src/**`.                                               |
 | Uses `EditorCloneError`, not `Reference EditorError`                                               | PASS          | `view.ts`, `iconview.ts`, `componentfactory.ts`.                                         |
-| No ReferenceEditor / cksource references                                                           | PASS          | Class prefix `.ck-*` is CSS convention from architecture §5.4, not ReferenceEditor source citation. |
+| No reference editor vendor references                                                           | PASS          | Class prefix `.ck-*` is CSS convention from architecture §5.4, not ReferenceEditor source citation. |
 | Template DSL derived from architecture §5.1 object-tree description + HTML DOM Standard | PASS          | Spec citations in `template.ts` / `view.ts`.                                             |
 | SVG allowlist sanitizer independently specified (no external editor source)             | PASS          | Explicit tag/attr sets in `iconview.ts`; rejects `<script>`, external `href`.            |
 | No new runtime dependencies                                                             | PASS          | Depends only on workspace `@editor-clone/utils` + `@editor-clone/core`.                        |

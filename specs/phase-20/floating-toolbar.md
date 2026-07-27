@@ -47,4 +47,4 @@ Missing component factory names are skipped, allowing host builds with smaller p
 
 - Unit coverage validates collision-aware positioning, config parsing, text-selection detection, opening for text selections, configured component rendering, keyboard focus, Escape close/focus return, collapsed-selection close, and IME-composition suppression.
 - Browser coverage validates ClassicEditor integration with real inline formatting controls, editable focus preservation, `Alt+F10` access, Escape close, bold execution from the bubble, and IME-composition suppression.
-- Clean-room note: no Reference Editor/CKSource source, docs, or generated bundle was inspected for this slice.
+- Clean-room note: no the reference editor vendor source, docs, or generated bundle was inspected for this slice.
